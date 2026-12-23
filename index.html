@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Enchantments Expansion wiki</title>
+<meta name="claude:search" content="A game wiki for the Enchantments Expansion datapack. Search every enchantment by item and source, watch the datapack animations in 3D, plan a full gear loadout on an anvil that detects combos, and look up fusions, hunter contracts, elements, the Rift, the Frostmas event, titles and changelogs. Pixel-art midnight library with an enchanting altar, floating book and flying runes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="wiki.css?v=10.9.0-1798044535" rel="stylesheet">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#library"><canvas id="logo" width="20" height="24"></canvas><span>Enchantments Expansion</span></a>
+  <div class="sw"><button id="snd" aria-pressed="true">Sound</button><button id="mot" aria-pressed="true">Motion</button></div>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+<section class="hero" id="hero">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="htext">
+    <h1 id="ht">Enchantments Expansion</h1>
+    <p id="hs">The full library.</p>
+  </div>
+</section>
+<main id="app"></main>
+<footer id="foot"></footer>
+<dialog id="dlg" aria-label="Enchantment"></dialog>
+<dialog id="fxd" aria-label="Animation"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js?v=10.9.0-1798044535"></script>
+<script src="pixels.js?v=10.9.0-1798044535"></script>
+<script src="player.js?v=10.9.0-1798044535"></script>
+<script src="wiki.js?v=10.9.0-1798044535"></script>
+</body>
+</html>
