@@ -246,9 +246,24 @@ V.frostmas = ['Frostmas', 'Frostmas', () => 'The Wintertrader is trapped in eter
 const lum = h => [1, 3, 5].reduce((a, i, k) => a + parseInt(h.substr(i, 2), 16) * [.3, .59, .11][k], 0), bright = c => { let x = [...c].sort((a, b) => lum(b) - lum(a))[0] || '#dddddd'; while (lum(x) < 135) x = mix(x, .2); return x; };
 V.titles = ['Titles', `${D.titles.length} titles`, () => 'Earn them, then equip one with /trigger ee.title so it shows in the player list.', () => `<div class="ttl">${D.titles.map(t => `<div><b style="color:${bright(t.c)}">${esc(t.name)}</b><span class="dim">${esc(t.how)}</span></div>`).join('')}</div>`];
 let lg = 0;
-const md = s => { let u = 0, o = ''; const inl = t => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>'); for (const l of s.split('\n')) { const m = l.match(/^\s*[-*] (.*)/), h = l.match(/^(#{1,4}) (.*)/); if (m) { if (!u) o += '<ul>'; u = 1; o += `<li>${inl(m[1])}</li>`; continue; } if (u) o += '</ul>'; u = 0; if (h) o += `<h${Math.max(2, h[1].length)}>${inl(h[2])}</h${Math.max(2, h[1].length)}>`; else if (l.trim()) o += `<p>${inl(l)}</p>`; } return o + (u ? '</ul>' : ''); };
+const md = s => {
+  const inl = t => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+  const row = (l, c) => `<tr>${l.trim().replace(/^\||\|$/g, '').split('|').map(x => `<${c}>${inl(x.trim())}</${c}>`).join('')}</tr>`;
+  let o = '', open = [], T = 0;
+  const lists = n => { while (open.length && open.at(-1) > n) { o += '</li></ul>'; open.pop(); } }, table = () => { if (T) o += '</tbody></table></div>'; T = 0; };
+  for (const l of s.split(/\r?\n/)) {
+    const m = l.match(/^(\s*)[-*] (.*)/), h = l.match(/^(#{1,4}) (.*)/);
+    if (/^\s*\|/.test(l)) { lists(-1); if (/^[\s|:-]+$/.test(l)) continue; if (T) o += row(l, 'td'); else { o += `<div class="tbl"><table><thead>${row(l, 'th')}</thead><tbody>`; T = 1; } continue; }
+    table();
+    if (m) { const n = m[1].length; lists(n); if (open.at(-1) === n) o += '</li>'; else { o += '<ul>'; open.push(n); } o += `<li>${inl(m[2])}`; continue; }
+    if (!l.trim()) continue;
+    lists(-1);
+    const k = h && Math.max(2, h[1].length); o += h ? `<h${k}>${inl(h[2])}</h${k}>` : `<p>${inl(l)}</p>`;
+  }
+  table(); lists(-1); return o;
+};
 V.changelog = ['Changelog', 'Changelog', () => 'One book per version, the newest first.', () => { const L = D.logs.some(l => l.v === 'v' + D.version) ? D.logs : [{v: 'v' + D.version, md: ''}, ...D.logs], x = L[lg] || L[0], C = ['#8e2f3f', '#2f6f77', '#6a4a9c', '#a06a2a', '#39507f']; return `<div class="spines">${L.map((l, i) => `<button data-l="${i}" aria-pressed="${l === x}" style="--c:${C[i % 5]}">${esc(l.v)}</button>`).join('')}</div>
-<div class="log" style="margin-top:22px">${x.md ? md(x.md) : `<h2>${esc(x.v)}</h2><p>The notes for this version haven't been added yet.</p>`}</div>${x.ench?.length ? `<h2 class="mt" style="margin-bottom:16px">In this version</h2>${shop(x.ench.map(i => E[i]))}` : ''}`; }, () => $$('[data-l]').forEach(b => b.onclick = () => { lg = +b.dataset.l; tone('page'); body(); })];
+<div class="log" style="margin-top:22px">${x.md ? md(x.md) : `<h2>${esc(x.v)}</h2><p>The notes for this version haven't been added yet.</p>`}</div>${x.ench?.length ? `<h2 class="mt" style="margin-bottom:16px">In this version</h2>${shop(x.ench.map(i => E[i]))}` : ''}`; }, () => $$('[data-l]').forEach(b => b.onclick = () => { const x = $('.spines').scrollLeft; lg = +b.dataset.l; tone('page'); body(); $('.spines').scrollLeft = x; })];
 
 /* ---------- routing ---------- */
 let view = '', sub = 'fire';

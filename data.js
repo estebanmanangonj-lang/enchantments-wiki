@@ -37,7 +37,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: a magic water dome for 15 seconds. Inside you swim fast and breathe, enemies drown and slow down. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "aegis-shell",
@@ -52,7 +56,10 @@ window.WIKI = {
 "desc": "Every 30 seconds a golden shell charges that soaks up the next hit you take (up to 20 damage).",
 "contract": "epic",
 "tier": "contract-epic",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0"
+]
 },
 {
 "id": "afterburner",
@@ -68,7 +75,10 @@ window.WIKI = {
 "evolves": "Evolves by flying with an Elytra.",
 "catalyst": "Fire Charge",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "agility",
@@ -104,7 +114,10 @@ window.WIKI = {
 "evolves": "Evolves by jumping.",
 "catalyst": "Phantom Membrane",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1"
+]
 },
 {
 "id": "alchemist",
@@ -120,7 +133,10 @@ window.WIKI = {
 "evolves": "Evolves by drinking potions.",
 "catalyst": "Brewing Stand",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v8.0"
+]
 },
 {
 "id": "angler",
@@ -136,7 +152,11 @@ window.WIKI = {
 "evolves": "Evolves by catching fish.",
 "catalyst": "Cod",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0",
+"v4"
+]
 },
 {
 "id": "anti-knockback",
@@ -157,7 +177,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -173,7 +194,10 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 30 seconds of the hunt: everyone within 64 blocks glows through walls and you get Speed II. Every kill fully heals you and adds 5 seconds. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "archaeologist",
@@ -189,7 +213,11 @@ window.WIKI = {
 "evolves": "Evolves by brushing suspicious blocks.",
 "catalyst": "Decorated Pot",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0",
+"v6.0"
+]
 },
 {
 "id": "arise",
@@ -204,7 +232,11 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: up to 15 mobs you killed in the last minute rise as shadow allies for 45 seconds. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.6"
+]
 },
 {
 "id": "attack-speed",
@@ -222,7 +254,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -240,7 +273,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -258,7 +292,9 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.6",
+"v8.0"
 ]
 },
 {
@@ -282,7 +318,9 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.9.1",
+"v9.6"
 ]
 },
 {
@@ -300,7 +338,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -339,7 +378,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -357,7 +397,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -373,7 +414,10 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: a mysterious merchant appears for 60 seconds with random overpowered trades. Cooldown: 10 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "blink",
@@ -390,7 +434,9 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0",
+"v6.0"
 ]
 },
 {
@@ -408,7 +454,9 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6",
+"v8.0"
 ]
 },
 {
@@ -426,7 +474,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -445,7 +494,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v9.10.0"
+"v9.10.0",
+"v8.0"
 ]
 },
 {
@@ -462,7 +512,12 @@ window.WIKI = {
 "evolves": "Evolves by bouncing.",
 "catalyst": "Slime Ball",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6",
+"v2"
+]
 },
 {
 "id": "bounty-sense",
@@ -479,7 +534,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -497,7 +553,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -515,7 +572,9 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.1",
+"v8.0"
 ]
 },
 {
@@ -532,7 +591,10 @@ window.WIKI = {
 "evolves": "Evolves by mining blocks.",
 "catalyst": "Map",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "burnless",
@@ -596,7 +658,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -613,7 +676,10 @@ window.WIKI = {
 "evolves": "Evolves by recoloring blocks.",
 "catalyst": "White Dye",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v8.0"
+]
 },
 {
 "id": "cloud-step",
@@ -630,7 +696,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -647,7 +714,10 @@ window.WIKI = {
 "evolves": "Evolves by shooting.",
 "catalyst": "Arrow",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "cobweb",
@@ -682,7 +752,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Egg",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v7.0"
+]
 },
 {
 "id": "copycat",
@@ -702,7 +776,9 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.8.1",
+"v9.6"
 ]
 },
 {
@@ -718,7 +794,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: instantly mine an 11x11x11 area where you look and get all the drops. Never breaks bedrock. Cooldown: 60s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "cryo-bolt",
@@ -735,7 +815,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -753,7 +834,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -771,7 +853,8 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.6"
 ]
 },
 {
@@ -787,7 +870,10 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: every tree within 20 blocks is chopped down at once. You get all the logs and saplings to replant. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "demolition",
@@ -805,7 +891,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -822,7 +909,10 @@ window.WIKI = {
 "evolves": "Evolves by keeping it equipped.",
 "catalyst": "Rotten Flesh",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "domain-expansion",
@@ -837,7 +927,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: a dark domain of 15 blocks traps every enemy for 15 seconds. They take damage nonstop and can't leave, and your hits heal you. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "dominion",
@@ -852,7 +946,12 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: take over the minds of the 2 nearest mobs for 45 seconds and they fight for you. The nearest player gets confused. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.4",
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "domino",
@@ -873,7 +972,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -890,7 +990,10 @@ window.WIKI = {
 "evolves": "Evolves by fishing.",
 "catalyst": "Salmon",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "double-hit",
@@ -908,7 +1011,9 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6",
+"v5.0"
 ]
 },
 {
@@ -927,7 +1032,10 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7.1",
+"v6.4",
+"v6.3"
 ]
 },
 {
@@ -947,7 +1055,10 @@ window.WIKI = {
 "v10.6.0",
 "v10.0.0",
 "v9.10.0",
-"v9.9.3"
+"v9.9.3",
+"v9.9.2",
+"v9.9.1",
+"v9.9"
 ]
 },
 {
@@ -966,7 +1077,8 @@ window.WIKI = {
 "slot": 1,
 "logs": [
 "v10.8.0",
-"v9.10.0"
+"v9.10.0",
+"v8.0"
 ]
 },
 {
@@ -986,7 +1098,11 @@ window.WIKI = {
 "logs": [
 "v10.6.0",
 "v10.5.0",
-"v9.9.3"
+"v9.9.3",
+"v9.9.2",
+"v9.9.1",
+"v9.9",
+"v6.0"
 ]
 },
 {
@@ -1002,7 +1118,12 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: the ground cracks open in a 35 block line. Enemies on it take 28 damage and get stuck in the crack. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "curse-of-echo",
@@ -1040,7 +1161,10 @@ window.WIKI = {
 "evolves": "Evolves by shooting.",
 "catalyst": "Goat Horn",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "echo-strike",
@@ -1057,7 +1181,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -1074,7 +1199,11 @@ window.WIKI = {
 "evolves": "Evolves by sending pulses.",
 "catalyst": "Sculk Sensor",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v2"
+]
 },
 {
 "id": "eclipse",
@@ -1089,7 +1218,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: darkness falls within 30 blocks: enemies go blind and weak while you get Night Vision, Invisibility, Speed and Strength for 15 seconds. Cooldown: 90s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "eternal",
@@ -1123,7 +1256,10 @@ window.WIKI = {
 "evolves": "Evolves by keeping it equipped.",
 "catalyst": "Netherite Scrap",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.8"
+]
 },
 {
 "id": "event-horizon",
@@ -1140,7 +1276,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -1158,7 +1295,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -1177,7 +1316,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v4"
 ]
 },
 {
@@ -1195,7 +1335,10 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.6",
+"v8.0",
+"v7.0"
 ]
 },
 {
@@ -1212,7 +1355,10 @@ window.WIKI = {
 "evolves": "Evolves by keeping it equipped.",
 "catalyst": "Soul Lantern",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "fangs",
@@ -1230,7 +1376,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -1248,7 +1395,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -1265,7 +1413,10 @@ window.WIKI = {
 "evolves": "Evolves by tilling the ground.",
 "catalyst": "Pumpkin Seeds",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "finale",
@@ -1281,7 +1432,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Firework Rocket",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.8.1",
+"v9.6"
+]
 },
 {
 "id": "flight",
@@ -1315,7 +1470,10 @@ window.WIKI = {
 "desc": "Ores drop already smelted: raw iron, gold and copper become ingots, and ancient debris becomes netherite scrap. You also get a bit of XP.",
 "contract": "rare",
 "tier": "contract-rare",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0"
+]
 },
 {
 "id": "freezing",
@@ -1355,7 +1513,10 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v9.9.3"
+"v9.9.3",
+"v9.9.2",
+"v9.6",
+"v2"
 ]
 },
 {
@@ -1373,7 +1534,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v7.0"
 ]
 },
 {
@@ -1409,7 +1571,11 @@ window.WIKI = {
 "tier": "mythic",
 "fits": "Helmets",
 "desc": "Look up and double-tap sneak: a wave of cold freezes every enemy within 25 blocks for 6 s. When they thaw they take 8/10/12 damage. Cooldown 3 min.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.7",
+"v9.7"
+]
 },
 {
 "id": "avalanche",
@@ -1423,7 +1589,10 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Boots",
 "desc": "No fall damage. Landing from 4+ blocks blasts snow: 2/3/4 frost damage and Slowness to enemies within 4/5/6 blocks.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "blizzard",
@@ -1437,7 +1606,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Tridents",
 "desc": "Where your thrown trident hits, a blizzard rages for 6 s: Slowness II and 1/1.5/2 frost damage every half second within 4 blocks.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "brain-freeze",
@@ -1451,7 +1623,10 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Swords",
 "desc": "Every hit chills the target. The 5th hit in a row freezes it solid for 1/1.5/2 seconds.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "cold-snap",
@@ -1465,7 +1640,10 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Axes",
 "desc": "Critical hits burst into ice shards that deal 3/4/5 frost damage to every enemy within 3 blocks.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "festive-blessing",
@@ -1479,7 +1657,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Chestplates",
 "desc": "Every kill heals you and every player within 8/10/12 blocks (Instant Health I/II, plus Regeneration II at III).",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "frozen-comet",
@@ -1493,7 +1674,12 @@ window.WIKI = {
 "tier": "mythic",
 "fits": "Tridents",
 "desc": "Press drop (Q) with it in your hand: a giant ice comet falls where you look (48 blocks): 15/20/25 damage within 6 blocks, survivors freeze for 3 s. Cooldown 2 min.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.7",
+"v9.9.1",
+"v9.7"
+]
 },
 {
 "id": "gingerbread-guard",
@@ -1507,7 +1693,11 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Chestplates",
 "desc": "A gingerbread shield absorbs the next hit (4/8/12 damage). It grows back 30/25/20 seconds after it breaks.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.8",
+"v9.7"
+]
 },
 {
 "id": "gingerbread-house",
@@ -1525,7 +1715,12 @@ window.WIKI = {
 "gingerbread-guard",
 "yeti-fur"
 ],
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.8",
+"v9.7"
+]
 },
 {
 "id": "glacial-smash",
@@ -1539,7 +1734,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Maces",
 "desc": "Smash attacks freeze every enemy within 5 blocks for 1.5/2/2.5 s and raise a ring of ice spikes.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "glacier-wall",
@@ -1553,7 +1751,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Shields",
 "desc": "Block a hit while sneaking to raise a 5x3 wall of ice in front of you for 8 s. Cooldown 15/12/10 s.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "ice-fishing",
@@ -1569,7 +1770,8 @@ window.WIKI = {
 "desc": "During Frostmas, catches have a 20/30/40% chance to bring up Frost Shards. Any time: 10/15/20% chance for a frozen gift.",
 "slot": 0,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7"
 ]
 },
 {
@@ -1584,7 +1786,11 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Axes",
 "desc": "Whatever you kill turns into an ice statue that explodes 1 s later for 4/6/8 frost damage around it.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.7"
+]
 },
 {
 "id": "ice-skates",
@@ -1600,7 +1806,8 @@ window.WIKI = {
 "desc": "Speed I/II/III on ice and snow. Water under your feet freezes in a 2/3/4 block radius.",
 "slot": 0,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7"
 ]
 },
 {
@@ -1615,7 +1822,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Bows",
 "desc": "Arrows become icicles that pierce 5 targets and burst into ice shards (3/4/5 frost damage) where they land.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "northern-lights",
@@ -1629,7 +1839,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Helmets",
 "desc": "At night: Night Vision, and enemies within 16/20/24 blocks glow. An aurora shines above your head.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "permafrost",
@@ -1646,7 +1859,8 @@ window.WIKI = {
 "desc": "Ice and snow always drop themselves (no Silk Touch needed) plus 1/2/3 extra. Mining them gives you Haste II.",
 "slot": 0,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7"
 ]
 },
 {
@@ -1661,7 +1875,11 @@ window.WIKI = {
 "tier": "mythic",
 "fits": "Swords",
 "desc": "Every kill: +1 damage (max 10/15/20 stacks, 30 s). Press drop (Q) with it in your hand: Polar Roar: a giant polar bear roars, dealing 6 + 2 per stack within 10 blocks. Cooldown 90 s.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.7",
+"v9.7"
+]
 },
 {
 "id": "santas-sack",
@@ -1679,7 +1897,10 @@ window.WIKI = {
 "stocking-stuffer",
 "ice-fishing"
 ],
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "shatter",
@@ -1697,7 +1918,10 @@ window.WIKI = {
 "brain-freeze",
 "cold-snap"
 ],
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "sleigh-ride",
@@ -1711,7 +1935,12 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Elytra",
 "desc": "While gliding you drop present bombs (4/5/6 damage) every 0.75/0.6/0.5 s and get a sleigh-bell boost every 10 s.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.7.1",
+"v9.7"
+]
 },
 {
 "id": "snow-machine",
@@ -1725,7 +1954,12 @@ window.WIKI = {
 "tier": "mythic",
 "fits": "Chestplates",
 "desc": "Look up and double-tap sneak: place a Snow Machine for 20/25/30 s. Enemies entering its 8-block zone freeze for 1.5 s; you get Regeneration II inside. Cooldown 2 min.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.7",
+"v9.9.1",
+"v9.7"
+]
 },
 {
 "id": "snowballer",
@@ -1739,7 +1973,10 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Bows",
 "desc": "Every 3rd arrow comes with a volley of 6/8/10 icy snowballs that deal 2 frost damage and slow.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "snowboard",
@@ -1757,7 +1994,11 @@ window.WIKI = {
 "ice-skates",
 "avalanche"
 ],
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7.1",
+"v9.7"
+]
 },
 {
 "id": "snowflake-shower",
@@ -1773,7 +2014,8 @@ window.WIKI = {
 "desc": "20% of hits summon a giant spinning snowflake over the target for 3 s, dealing 2/3/4 frost damage every half second around it.",
 "slot": 0,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7"
 ]
 },
 {
@@ -1788,7 +2030,10 @@ window.WIKI = {
 "tier": "legendary",
 "fits": "Crossbows",
 "desc": "Bolts sting with Poison II for 4 s and freeze the target for 1/1.5/2 seconds.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "stocking-stuffer",
@@ -1802,7 +2047,10 @@ window.WIKI = {
 "tier": "normal",
 "fits": "Leggings",
 "desc": "Kills have a 5/8/12% chance to drop a Christmas stocking full of random gifts.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "thundersnow",
@@ -1820,7 +2068,10 @@ window.WIKI = {
 "brain-freeze",
 "snowflake-shower"
 ],
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7"
+]
 },
 {
 "id": "yeti-call",
@@ -1834,7 +2085,11 @@ window.WIKI = {
 "tier": "mythic",
 "fits": "Leggings",
 "desc": "Look up and double-tap sneak: summon a giant Yeti ally for 45 s. It hits for 12/15/18 and throws ice boulders. Cooldown 3 min.",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.7",
+"v9.7"
+]
 },
 {
 "id": "yeti-fur",
@@ -1850,7 +2105,8 @@ window.WIKI = {
 "desc": "Immune to frost damage. In snowy biomes: Regeneration while it snows (I), always (II), Regeneration II (III). At III you can't be frozen.",
 "slot": 0,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7"
 ]
 },
 {
@@ -1866,7 +2122,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: every crop within 32 blocks grows to full and you are healed. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "gambler",
@@ -1886,7 +2146,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -1907,7 +2168,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -1926,7 +2188,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -1964,7 +2227,12 @@ window.WIKI = {
 "evolves": "Evolves by grappling.",
 "catalyst": "Tripwire Hook",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6",
+"v2"
+]
 },
 {
 "id": "gravity",
@@ -1982,7 +2250,9 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.0.0"
+"v10.0.0",
+"v9.6",
+"v9.0"
 ]
 },
 {
@@ -2000,7 +2270,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2018,7 +2289,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -2035,7 +2308,10 @@ window.WIKI = {
 "evolves": "Evolves by trading with villagers.",
 "catalyst": "Emerald Block",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "hail-of-arrows",
@@ -2050,7 +2326,10 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: 60 homing arrows rain down on every enemy within 30 blocks. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "harvest-moon",
@@ -2067,7 +2346,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -2087,7 +2367,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2128,7 +2409,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2146,7 +2428,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -2165,7 +2448,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.6"
 ]
 },
 {
@@ -2186,7 +2470,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -2202,7 +2487,12 @@ window.WIKI = {
 "desc": "In mid-air, press sneak and jump together to stop falling and float in place for 3 seconds. Cooldown: 10s.",
 "contract": "epic",
 "tier": "contract-epic",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6",
+"v8.0"
+]
 },
 {
 "id": "hunters-mark",
@@ -2219,7 +2509,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2237,7 +2528,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -2255,7 +2547,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2273,7 +2566,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -2291,7 +2585,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -2309,7 +2604,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v7.0"
 ]
 },
 {
@@ -2325,7 +2621,11 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 20 seconds unstoppable: you run fast, nothing pushes you and you run over everything you touch. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "juggler",
@@ -2341,7 +2641,10 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Honey Block",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "kinetic",
@@ -2357,7 +2660,10 @@ window.WIKI = {
 "evolves": "Evolves by blocking attacks with the shield.",
 "catalyst": "Piston",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "kingslayer",
@@ -2376,7 +2682,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2392,7 +2699,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: tentacles grab up to 8 enemies within 15 blocks, lift them and slam them into the ground. Cooldown: 90s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "landscaper",
@@ -2410,7 +2721,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v6.0"
 ]
 },
 {
@@ -2428,7 +2740,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -2447,7 +2760,10 @@ window.WIKI = {
 "slot": 1,
 "logs": [
 "v10.5.0",
-"v9.10.0"
+"v9.10.0",
+"v9.9.4",
+"v9.6",
+"v8.0"
 ]
 },
 {
@@ -2466,7 +2782,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -2482,7 +2799,12 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 6 shadow clones with your face and your weapon fight for you for 45 seconds. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.4",
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "leviathan",
@@ -2497,7 +2819,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: summon an abyssal beast and ride it through the sky for 30 seconds. Its beam blasts what is in front of you. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "life-steal",
@@ -2534,7 +2860,10 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: for 20 seconds every cooldown you have recharges 5 times faster, Mythic ones included, and you get Speed III, Haste III and Strength II. Cooldown: 4 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "longevity",
@@ -2570,7 +2899,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7.1"
 ]
 },
 {
@@ -2588,7 +2918,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -2606,7 +2937,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2625,7 +2957,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v4"
 ]
 },
 {
@@ -2644,7 +2977,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v6.0"
 ]
 },
 {
@@ -2662,7 +2996,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -2683,7 +3018,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -2709,7 +3045,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -2727,7 +3064,10 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.9.1",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -2785,7 +3125,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: the crossbow fires 40 heavy arrows in 4 seconds wherever you aim. Cooldown: 60s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "mirage",
@@ -2800,7 +3144,10 @@ window.WIKI = {
 "desc": "Below half health you vanish in a cloud of smoke: Invisibility and Speed II for 4 seconds. Cooldown: 45s.",
 "contract": "epic",
 "tier": "contract-epic",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0"
+]
 },
 {
 "id": "mirror",
@@ -2816,7 +3163,11 @@ window.WIKI = {
 "evolves": "Evolves by blocking attacks with the shield.",
 "catalyst": "Glass",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v6.0"
+]
 },
 {
 "id": "momentum",
@@ -2832,7 +3183,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Redstone",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v8.0"
+]
 },
 {
 "id": "monster-magnet",
@@ -2847,7 +3202,10 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: pulls every hostile mob within 48 blocks to you and gives you Resistance III for 10 seconds. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "necromancer",
@@ -2863,7 +3221,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Bone",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v2"
+]
 },
 {
 "id": "omnislash",
@@ -2880,7 +3242,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -2919,7 +3283,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -2935,7 +3300,11 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: open the box and unleash 1 of 10 random powers: a bee swarm, a lightning storm, treasure, a wolf pack, frozen time... or a chicken party. Cooldown: 60s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "parachute",
@@ -2954,7 +3323,10 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.7.1",
+"v7.1",
+"v4"
 ]
 },
 {
@@ -2991,7 +3363,9 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.7.1",
+"v6.0"
 ]
 },
 {
@@ -3033,7 +3407,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.6"
 ]
 },
 {
@@ -3054,7 +3429,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6"
 ]
 },
 {
@@ -3072,7 +3448,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -3089,7 +3466,10 @@ window.WIKI = {
 "evolves": "Evolves by walking and sprinting.",
 "catalyst": "Rabbit Hide",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v8.0"
+]
 },
 {
 "id": "poisoning",
@@ -3107,7 +3487,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -3124,7 +3505,12 @@ window.WIKI = {
 "evolves": "Evolves by pole vaulting.",
 "catalyst": "Bamboo",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6",
+"v8.0"
+]
 },
 {
 "id": "polymorph",
@@ -3141,7 +3527,9 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6",
+"v8.0"
 ]
 },
 {
@@ -3159,7 +3547,11 @@ window.WIKI = {
 "evolves": "Evolves by teleporting.",
 "catalyst": "Ender Pearl",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v2"
+]
 },
 {
 "id": "portal-punch",
@@ -3179,7 +3571,9 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.9.1",
+"v9.6"
 ]
 },
 {
@@ -3742,7 +4136,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: fire a rainbow laser for 4 seconds that follows your aim, hitting fast and pushing enemies. Cooldown: 90s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "projectile-deflection",
@@ -3778,7 +4176,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -3796,7 +4195,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -3815,7 +4215,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v8.0"
 ]
 },
 {
@@ -3842,7 +4243,8 @@ window.WIKI = {
 "slot": 1,
 "logs": [
 "v10.9.0",
-"v10.0.0"
+"v10.0.0",
+"v9.6"
 ]
 },
 {
@@ -3859,7 +4261,11 @@ window.WIKI = {
 "evolves": "Evolves by harvesting crops.",
 "catalyst": "Hay Block",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0",
+"v4"
+]
 },
 {
 "id": "recall",
@@ -3874,7 +4280,11 @@ window.WIKI = {
 "desc": "Double-tap sneak while standing still to set an anchor. Do it again to return to it from anywhere in the same dimension. Cooldown: 60s.",
 "contract": "legendary",
 "tier": "contract-legendary",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.2",
+"v7.0"
+]
 },
 {
 "id": "recurve",
@@ -3891,7 +4301,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -3910,7 +4321,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v2"
 ]
 },
 {
@@ -3926,7 +4338,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: fully repairs every item in your inventory and armor. Cooldown: 5 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "ricochet",
@@ -3943,7 +4359,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Flint",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v2"
+]
 },
 {
 "id": "riders-bond",
@@ -3960,7 +4380,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -3977,7 +4398,11 @@ window.WIKI = {
 "evolves": "Evolves by riding hooked mobs.",
 "catalyst": "Saddle",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v8.0"
+]
 },
 {
 "id": "sanctuary-dome",
@@ -3994,7 +4419,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -4012,7 +4439,8 @@ window.WIKI = {
 "tier": "legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v5.0"
 ]
 },
 {
@@ -4028,7 +4456,11 @@ window.WIKI = {
 "desc": "Dropping below 4 hearts gives you Regeneration III and Speed II for 5 seconds. Cooldown: 60s.",
 "contract": "rare",
 "tier": "contract-rare",
-"slot": 1
+"slot": 1,
+"logs": [
+"v7.0",
+"v6.0"
+]
 },
 {
 "id": "seeker",
@@ -4053,7 +4485,8 @@ window.WIKI = {
 "v10.4.0",
 "v10.3.0",
 "v10.2.1",
-"v10.2.0"
+"v10.2.0",
+"v7.0"
 ]
 },
 {
@@ -4071,7 +4504,9 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v9.10.0"
+"v9.10.0",
+"v9.9.1",
+"v8.0"
 ]
 },
 {
@@ -4089,7 +4524,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -4107,7 +4544,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -4124,7 +4562,10 @@ window.WIKI = {
 "evolves": "Evolves by shearing sheep.",
 "catalyst": "Wheat",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "shield-charge",
@@ -4141,7 +4582,10 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.7.1",
+"v9.6",
+"v8.0"
 ]
 },
 {
@@ -4160,7 +4604,10 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.7.1",
+"v9.6",
+"v4"
 ]
 },
 {
@@ -4178,7 +4625,10 @@ window.WIKI = {
 "evolves": "Evolves by shooting.",
 "catalyst": "Fermented Spider Eye",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v8.0"
+]
 },
 {
 "id": "silk-grasp",
@@ -4195,7 +4645,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -4213,7 +4664,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -4230,7 +4682,10 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Pointed Dripstone",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "skyfall",
@@ -4245,7 +4700,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: gravity flips for every enemy within 25 blocks: they shoot up into the sky and crash back down. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "skywalker",
@@ -4260,7 +4719,11 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 45 seconds walking on air: glass appears under your feet and fades away behind you. Sneak to go down. Cooldown: 60s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "slide",
@@ -4276,7 +4739,12 @@ window.WIKI = {
 "evolves": "Evolves by sliding.",
 "catalyst": "Packed Ice",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6",
+"v6.0"
+]
 },
 {
 "id": "smelting",
@@ -4312,7 +4780,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -4328,7 +4797,10 @@ window.WIKI = {
 "desc": "Each kill stores a soul. At 10 souls they are released: you are fully healed and get Resistance II for 10 seconds.",
 "contract": "epic",
 "tier": "contract-epic",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "soulbound",
@@ -4364,7 +4836,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.8"
 ]
 },
 {
@@ -4380,7 +4853,10 @@ window.WIKI = {
 "desc": "Hits launch a ghost sword that flies 8 blocks forward and deals 6 damage to everything it crosses. Cooldown: 1.5s.",
 "contract": "epic",
 "tier": "contract-epic",
-"slot": 1
+"slot": 1,
+"logs": [
+"v8.0"
+]
 },
 {
 "id": "spectral",
@@ -4396,7 +4872,11 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Glowstone Dust",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v8.0"
+]
 },
 {
 "id": "speed-force",
@@ -4411,7 +4891,12 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 20 seconds at extreme speed: you run on water, run up walls and your afterimages hit everyone you pass. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.7.1",
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "spiky",
@@ -4446,7 +4931,11 @@ window.WIKI = {
 "evolves": "Evolves by spotting targets.",
 "catalyst": "Ender Eye",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.9.1",
+"v9.6"
+]
 },
 {
 "id": "starfall",
@@ -4461,7 +4950,10 @@ window.WIKI = {
 "desc": "Every 15th kill calls a rain of falling stars that deal 10 damage to every enemy within 10 blocks.",
 "contract": "legendary",
 "tier": "contract-legendary",
-"slot": 1
+"slot": 1,
+"logs": [
+"v6.0"
+]
 },
 {
 "id": "storm-caller",
@@ -4484,7 +4976,8 @@ window.WIKI = {
 "tier": "fusion",
 "slot": 1,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v5.1"
 ]
 },
 {
@@ -4502,7 +4995,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -4519,7 +5013,10 @@ window.WIKI = {
 "evolves": "Evolves by killing mobs.",
 "catalyst": "Jukebox",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "supernova",
@@ -4536,7 +5033,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -4554,7 +5053,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -4589,7 +5089,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: raise a 7x4 wall of earth in front of you that launches enemies. It sinks after 10 seconds. Cooldown: 30s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "telekinesis",
@@ -4606,7 +5110,10 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.6",
+"v9.4",
+"v8.0"
 ]
 },
 {
@@ -4624,7 +5131,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -4643,7 +5151,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v5.1"
 ]
 },
 {
@@ -4661,7 +5170,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -4679,7 +5189,8 @@ window.WIKI = {
 "tier": "legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v5.0"
 ]
 },
 {
@@ -4716,7 +5227,9 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.8",
+"v8.0"
 ]
 },
 {
@@ -4734,7 +5247,12 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v8.1",
+"v8.0",
+"v7.2",
+"v7.0",
+"v6.0"
 ]
 },
 {
@@ -4752,7 +5270,9 @@ window.WIKI = {
 "tier": "contract-mythic",
 "slot": 0,
 "logs": [
-"v10.6.0"
+"v10.6.0",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -4771,7 +5291,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v8.0"
 ]
 },
 {
@@ -4811,7 +5332,11 @@ window.WIKI = {
 "evolves": "Evolves by mining blocks.",
 "catalyst": "Gold Nugget",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.6",
+"v4"
+]
 },
 {
 "id": "true-shot",
@@ -4845,7 +5370,10 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: drills a 5x5 tunnel 50 blocks forward. Everything it digs goes to your inventory. Never breaks bedrock. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.6"
+]
 },
 {
 "id": "ultrakiller",
@@ -4860,7 +5388,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: for 10 seconds every hit takes 25% of the target's max health as true damage. Works on bosses. Cooldown: 3 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.9.1",
+"v9.6"
+]
 },
 {
 "id": "undertow",
@@ -4877,7 +5409,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v7.0"
 ]
 },
 {
@@ -4894,7 +5427,11 @@ window.WIKI = {
 "evolves": "Evolves by blocking attacks with the shield.",
 "catalyst": "Totem Of Undying",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v7.0"
+]
 },
 {
 "id": "undying-soul",
@@ -4911,7 +5448,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v7.0"
 ]
 },
 {
@@ -4929,7 +5467,9 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v9.7.1",
+"v7.0"
 ]
 },
 {
@@ -4966,7 +5506,11 @@ window.WIKI = {
 "desc": "Every 20 blocks you mine, the ores within 5 blocks glow through walls for 5 seconds, each in its own color.",
 "contract": "rare",
 "tier": "contract-rare",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.9.1",
+"v7.0"
+]
 },
 {
 "id": "veinminer",
@@ -5002,7 +5546,8 @@ window.WIKI = {
 "tier": "contract-epic",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v6.0"
 ]
 },
 {
@@ -5021,7 +5566,9 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.7",
+"v9.0"
 ]
 },
 {
@@ -5039,7 +5586,8 @@ window.WIKI = {
 "tier": "contract-legendary",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -5057,7 +5605,10 @@ window.WIKI = {
 "tier": "legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v9.7.1",
+"v7.2",
+"v5.0"
 ]
 },
 {
@@ -5074,7 +5625,11 @@ window.WIKI = {
 "evolves": "Evolves by jumping.",
 "catalyst": "Slime Block",
 "tier": "normal",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.7.1",
+"v9.6"
+]
 },
 {
 "id": "wardens-boom",
@@ -5092,7 +5647,8 @@ window.WIKI = {
 "slot": 1,
 "logs": [
 "v10.5.0",
-"v9.10.0"
+"v9.10.0",
+"v8.0"
 ]
 },
 {
@@ -5111,7 +5667,10 @@ window.WIKI = {
 "slot": 0,
 "logs": [
 "v10.1.5",
-"v10.1.1"
+"v10.1.1",
+"v9.7.1",
+"v9.3",
+"v9.0"
 ]
 },
 {
@@ -5129,7 +5688,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -5145,7 +5705,11 @@ window.WIKI = {
 "desc": "Look straight up and sneak for 2 seconds to drop a glowing beacon you can see through walls (up to 3). Do it next to one of your beacons to pick it up.",
 "contract": "rare",
 "tier": "contract-rare",
-"slot": 1
+"slot": 1,
+"logs": [
+"v9.9.1",
+"v8.0"
+]
 },
 {
 "id": "whirlwind",
@@ -5160,7 +5724,11 @@ window.WIKI = {
 "desc": "Press drop (Q) with it in your hand: you spin like a tornado for 7 seconds, pulling in and slashing everything around you. Cooldown: 60s.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 },
 {
 "id": "withering",
@@ -5196,7 +5764,8 @@ window.WIKI = {
 "tier": "legendary",
 "slot": 1,
 "logs": [
-"v10.8.0"
+"v10.8.0",
+"v5.0"
 ]
 },
 {
@@ -5226,7 +5795,8 @@ window.WIKI = {
 "tier": "normal",
 "slot": 1,
 "logs": [
-"v10.9.0"
+"v10.9.0",
+"v9.6"
 ]
 },
 {
@@ -5244,7 +5814,8 @@ window.WIKI = {
 "tier": "contract-rare",
 "slot": 1,
 "logs": [
-"v10.5.0"
+"v10.5.0",
+"v8.0"
 ]
 },
 {
@@ -5260,7 +5831,11 @@ window.WIKI = {
 "desc": "Look up and double-tap sneak: 90 seconds of moon gravity: giant jumps, slow falls and no fall damage. Cooldown: 2 min.",
 "contract": "mythic",
 "tier": "contract-mythic",
-"slot": 0
+"slot": 0,
+"logs": [
+"v9.3",
+"v9.0"
+]
 }
 ],
 "combos": [
@@ -8003,6 +8578,34 @@ window.WIKI = {
 "ench": []
 },
 {
+"v": "v9.9.7",
+"md": "# Enchantments Expansion v9.9.7 Changelog\n\n## Wintertrader: trade window is back\n\n- Right-clicking the Wintertrader opens the normal trade window again with every non-Mythic item: the Frost Heart, the normal books and the Frost Heart books (21 trades).\n- The 5 Mythic books (Polar Power, Snow Machine, Absolute Zero, Yeti Call, Frozen Comet) are only in the chat shop, which also appears when you right-click him. The price is still 4 Frost Hearts + 1 Prime Enchanted Echo Shard.\n- Wintertraders already in the world update by themselves the next time they load.\n",
+"ench": [
+"absolute-zero",
+"frozen-comet",
+"polar-power",
+"snow-machine",
+"yeti-call"
+]
+},
+{
+"v": "v9.9.6",
+"md": "# Enchantments Expansion v9.9.6 Changelog\n\n## Wintertrader: new chat shop\n\n- Right-clicking the Wintertrader now opens a clickable shop in chat instead of the trade window. Click **[Buy]** next to what you want.\n- Same 26 items and same prices as before (Frost Heart, the normal and Frost Heart books, and the Mythic books).\n- Payment is taken from your whole inventory, so you don't need the full stack in one slot.\n- Works with mods that add extra data to items (like Bliss Gems' owner tag), which broke the old trade window.\n- You must be within 8 blocks of the freed Wintertrader to buy. If he's still frozen, he tells you to finish the Frostmas quests.\n",
+"ench": []
+},
+{
+"v": "v9.9.5",
+"md": "# Enchantments Expansion v9.9.5 Changelog\n\n## Fix: Wintertrader trades couldn't be bought\n\n- Every Wintertrader payment (Prime Enchanted Echo Shard, Frost Heart, Frost Shard) now asks for the item exactly as you get it, so clicking a trade fills the slots from your inventory and lets you buy.\n- The Mythic books can now be bought with 4 Frost Hearts + 1 Prime Enchanted Echo Shard.\n- Wintertraders already in the world update their trades by themselves the next time they load.\n",
+"ench": []
+},
+{
+"v": "v9.9.4",
+"md": "# Enchantments Expansion v9.9.4 Changelog\n\n## Fix: Wintertrader Mythic books\n\n- The Mythic trades showed (and asked for) an \"Enchanted Book\" instead of the **Prime Enchanted Echo Shard**. They now show the real Prime Shard, with its name and look.\n- A Wintertrader that was already freed updates its trades by itself the next time it loads.\n\n## Change: Last Stand\n\n- Lasts **30 seconds** instead of 8: invincible, Strength II, Fire Resistance and Glowing.\n- To survive you must **kill a player** in that time. Mob kills no longer count. If you don't, you die.\n- Updated the description in the book, tome, ritual book, guide and list.\n",
+"ench": [
+"last-stand"
+]
+},
+{
 "v": "v9.9.3",
 "md": "# Enchantments Expansion v9.9.3 Changelog\n\nStarting point for development in Claude Code.\n\n## Dragon Soul: drink Dragon's Breath\n- Only the owner of the Dragon Soul (whoever has the sword in their inventory or offhand) can drink bottles of Dragon's Breath. In their hand the bottle glows and works like a potion; for anyone else it stays a normal bottle.\n- For 8 minutes it gives: Regeneration II, Absorption IV, Resistance I, Fire Resistance, Strength II and Speed II. You get the glass bottle back.\n- The drink has its own animation: wings, a purple pillar, a shockwave and a roar.\n\n## Included from v9.9.2 (on top of the patched v9.9.1)\n- The Frostmas menu uses its own trigger (`ee.fzm`). The old one clashed with Frenzy and gave \"You can only trigger objectives that are 'trigger' type\". Recover lost books works again, and Frenzy stacks are no longer reset.\n- Frostmas timers have their own scoreboard (`ee.fzx`).\n- Dragon's Breath fires forward, launches enemies into the air and slams them down. New animations for every Dragon Soul ability.\n- The Dragon Soul has priority on Q and on the gesture while it's ready.\n",
 "ench": [
@@ -8010,6 +8613,559 @@ window.WIKI = {
 "dragons-breath",
 "frenzy"
 ]
+},
+{
+"v": "v9.9.2",
+"md": "# Enchantments Expansion v9.9.2 Changelog\n\n## Dragon Soul\n\n- **Fix: Dragon's Breath did nothing.** The gesture is done looking up, so the 3 fireballs flew straight into the sky. Now they always fire forward, slightly toward the ground, in a fan.\n- **New: launch and slam.** Enemies hit by a Dragon's Breath fireball (not bosses) are thrown about 20 blocks into the sky. When they land they take normal fall damage plus 12 extra, with an impact shockwave.\n- **New animations for every ability:**\n  - **Casting (Spark and Breath):** big wings opening behind you, a purple pillar, a shockwave ring and a roar.\n  - **Dragon Spark:** wings and pillar where you leave, a shockwave and wings where you land, and a pillar on every mob it executes.\n  - **Dragon Curse:** a purple sigil under every cursed target, renewed every second, plus the chains.\n  - **Fireballs:** a thicker trail; the impact makes an explosion, a flash, a pillar and a shockwave.\n\n## Bug fix\n\n- Frostmas freezing (and other Frostmas timers) shared a scoreboard with the **Frenzy** enchantment's timer, so they interfered with each other. Frostmas now has its own scoreboard.\n\n## Frostmas menu fix\n\n- **Fix: \"You can only trigger objectives that are 'trigger' type\".** The Frostmas menu buttons (turn in, guide, recover lost books, thaw) used the `ee.fz` scoreboard, which already existed as the **Frenzy** kill counter, so the trigger was never created. The menu now uses its own trigger `ee.fzm`. Recover lost books works again.\n- This also fixes **Frenzy**: the menu was resetting its stacks every tick.\n\n## Dragon Soul priority\n\n- Dragon Spark (Q) and Dragon's Breath (gesture) go first while they are ready. While they recharge, the sword's other Q abilities and your armor's gesture abilities work as usual.\n",
+"ench": [
+"dragon-soul",
+"dragons-breath",
+"frenzy"
+]
+},
+{
+"v": "v9.9.1",
+"md": "# Enchantments Expansion v9.9.1 Changelog\n\nBug-fix release for v9.9 on Minecraft 26.3. \n\n## Fixes\n\n- **Invisible visuals are visible again.** 46 display blocks in 16 functions used the old `block_state:{Name:\"...\"}` format, which 26.3 turns into air. They now use `block_state:\"...\"`. Affected: the Frostmas ice shell when frozen, the Ice Spike ring, the Gingerbread House, Ice Sculptor statues, Frozen Comet, Snow Machine, the frozen Wintertrader, Sleigh Ride presents, Balloon balloons, Sentry, Waypoint, Earthsplitter, Medusa's Gaze and Vein Sense.\n- **Dragon's Breath hits things now.** You activate it by looking up, so the 3 fireballs used to fly straight into the sky. They now fire horizontally in the direction you face, 1 block off the ground, keeping the same ±10° spread.\n- **ARISE raises soldiers again.** Souls were recorded by looking for dying mobs, which Minecraft selectors never return, so ARISE never had any souls. Kills are now recorded when you kill a supported mob type while wearing the ARISE chestplate. Your own allies don't count.\n- **Spotter works when you look at the body.** Before, the target only glowed if you aimed at its feet. It now detects anything along your line of sight.\n- **Portal Punch teleports 15 blocks, not 30.** The height was being added twice, which could also put mobs inside blocks.\n\n## Dragon Soul ability priority\n\n- **Q (Dragon Spark):** if the sword also had another Q enchantment (like Ultrakiller), that one fired first. Now Dragon Spark always goes first while it's ready. While it recharges, Q uses the sword's other Q ability, so you don't lose it.\n- **Look up + double sneak (Dragon's Breath):** gesture abilities from your armor fired at the same time as Dragon's Breath. Now, while holding the Dragon Soul sword, Dragon's Breath goes first and alone while it's ready. While it recharges, the gesture uses your armor's abilities as usual.\n",
+"ench": [
+"arise",
+"balloon",
+"dragon-soul",
+"dragons-breath",
+"earthsplitter",
+"frozen-comet",
+"gingerbread-house",
+"ice-sculptor",
+"medusas-gaze",
+"portal-punch",
+"sentry",
+"sleigh-ride",
+"snow-machine",
+"spotter",
+"ultrakiller",
+"vein-sense",
+"waypoint"
+]
+},
+{
+"v": "v9.9",
+"md": "# Enchantments Expansion v9.9 Changelog: Dragon Soul\n\n## 🐉 Dragon Soul (new Draconic tier)\n\nThe one and only. Only **one** Dragon Soul can exist on the server, and it only goes on **swords**. Based on the dragon effect from Infuse SMP. Works in PvP, but never on you or on players in creative or spectator.\n\n### Passives (while held)\n\n- **Dragon's Sight:** every enemy within 50 blocks glows.\n- **Dragon Curse:** every hit curses the target for 7 seconds. Each time you hit a cursed target, every other target you cursed takes 4 damage. Cursed targets are linked to you by purple chains.\n\n### Abilities\n\n| Ability | How | Effect | Cooldown |\n| --- | --- | --- | --- |\n| Dragon Spark | Press drop (Q) | Teleports you up to 15 blocks where you look. Hostile mobs within 4 blocks of the landing spot die instantly (not bosses); players there get cursed. Cursing a player resets the cooldown | 10 s |\n| Dragon's Breath | Look up + double-tap sneak | 3 dragon fireballs (8 damage) that leave a cloud of dragon breath for 5 s and curse players | 30 s |\n\nBoth abilities have their own cooldown bar.\n\n### Forging it\n\n- Drop the **Dragon Egg + a book** on the ritual altar with **100 levels**. The levels are used up.\n- A 5-second animation: 4 end crystals beam into the altar, rings and spheres of the End, wings and dragon roars. Then a global title.\n- You get the **Dragon Soul book**. Drop it onto a sword to bind it.\n\n### The Dragon Heart\n\n- A giant Dragon Egg hologram floats over the altar where it was forged, with a **5000 HP** bossbar.\n- Hit it in melee to damage it. Each hit deals your weapon's attack damage, at most once every 0.6 seconds per player.\n- If nobody hits it for 1 minute, it heals 1% per second.\n- Whoever destroys it gets the **Dragon Egg**. The current Dragon Soul then crumbles from whatever sword or book has it, and a new one can be forged.\n\n### Indestructible\n\n- The sword is unbreakable and immune to fire, lava, explosions, cactus and lightning.\n- It never despawns on the ground and comes back to you from the void. The book has the same protection.\n",
+"ench": [
+"dragon-soul",
+"dragons-breath"
+]
+},
+{
+"v": "v9.8.1",
+"md": "# Enchantments Expansion v9.8.1 Changelog\n\nHotfix for v9.8 on Minecraft 26.3. v9.8 failed to load on a 26.3 server (\"Failed to load datapacks, can't proceed\"). v9.8.1 loads cleanly. No new content and no gameplay changes: only 16 files changed, everything else is identical to v9.8.\n\n## Fixes\n\n- **Copycat no longer breaks the whole pack.** The 12 Copycat trigger advancements (`ee:f/copy/*`) used a format 26.3 doesn't accept for the attacker check. They now check the same mob types in the 26.3 format.\n- **Frostmas sack loot fixed.** `ee:fz/sack` used the `value_check` condition, which doesn't exist in 26.3. It now uses `int_value_check` with `test`, so the Frost Shard bonus rolls work again.\n- **Ice spike ring animation works again.** `ee:fz/gs/hit` had doubled braces (`{{ }}`) in its `summon block_display` commands, so the function never compiled.\n- **Finale explosion deals damage again.** `ee:f/finale/boom` used the nonexistent damage type `minecraft:firework_rocket`. It now uses `minecraft:fireworks`.\n",
+"ench": [
+"copycat",
+"finale"
+]
+},
+{
+"v": "v9.8",
+"md": "# Enchantments Expansion v9.8 Changelog: Performance\n\nA performance update. No enchantment, function or feature was removed: all 274 enchantments and every file from v9.7 are still in the pack, and every per-tick command still runs.\n\n## Entity scans: 95 → 6 per tick\n\n- Before, the main tick ran about 95 `execute as @e[tag=…]` lines every tick. Each one went through every loaded entity in every dimension, even when only one or two entities mattered.\n- Now every entity that needs per-tick work gets an extra `ee.tk` tag when it receives its effect tag. One single scan goes over those entities and sends each one only to the effects it actually has.\n- The 4 separate fishing bobber scans are now one.\n- A safety check runs once per second and catches any entity that got an effect tag from somewhere else.\n- Frosty mobs and Eternal items keep their own scan, because there can be many of them and they last a long time.\n\n## No more lag spikes every 2 seconds\n\n- The 2, 4, 10, 20, 40, 60, 100 and 1200 tick timers used to fire on the same tick every 40 ticks. Now each one has its own offset, so the periodic work is spread out.\n- Each player now runs their periodic checks (item flush, lore, contracts, bars, etc.) on their own tick instead of every player at the same time.\n\n## Fewer player NBT reads\n\n- Gingerbread Guard and Gingerbread House no longer read the player's full NBT every tick. The shield now breaks using the \"damage absorbed\" statistic, with the same effect.\n\n## Bundled modules\n\n- Soulbound: its scan now only looks at item entities.\n- Eternal: the protection scan runs every 2 ticks instead of every tick.\n\n## Bug fix\n\n- Frostmas freezing and Time Stop both used the `ee.frozen` tag, so they interfered with each other. Frostmas freezing now has its own tag.\n",
+"ench": [
+"eternal",
+"gingerbread-guard",
+"gingerbread-house",
+"soulbound",
+"time-stop"
+]
+},
+{
+"v": "v9.7.1",
+"md": "# Enchantments Expansion v9.7.1 Changelog\n\nPerformance update for Minecraft 26.3. No gameplay changes: every enchantment, cooldown and combo works exactly as in 9.7. It only removes work the server was doing for no reason.\n\n## Why\n\nA spark profile of the server showed about 69 ms per tick (the limit is 50 ms), so the server was running at about 14 TPS. Around half of every tick was spent in this datapack, mostly in three places:\n\n- Enchantment conditions that checked a player tag through NBT. Each check turns the whole player into NBT (inventory, ender chest and everything else), every tick, for every enchanted item they wear. About 18% of the tick.\n- Longevity rewriting item durability every time a player moved one block, even when the value was already right. About 12% of the tick, mostly from vanilla advancement checks it set off.\n- Void Walker copying the whole player into storage every tick just to read their position. About 11% of the tick.\n\n## Changes\n\n### Tag checks now use scores\n\n- 17 enchantments had conditions of the form nbt {Tags:[...]} on their tick or location_changed effects: Air Jump, Bounce, Downfall, Grapple, Hover, Parachute, Phantom Wings, Pole Vault, Shield Charge, Shockwave, Slide, Speed Force, Updraft, Wall Jump, Warp Drive, Sleigh Ride and Snowboard.\n- Those conditions now read a score (entity_scores) instead of NBT. The tags are still there and still used everywhere else.\n- Each of the 25 tags involved has a matching objective named ee.tg.<name>, set or reset on the line right before every place the tag is added or removed (57 places), with the same conditions. Score and tag can never disagree, and conditions fire on the same tick as before.\n- New function ee:perf/tag_sync copies existing tags into the scores. It runs for online players on /reload and once for each player on their next tick (tracked with the ee.tgv objective), so players who already had a cooldown tag keep it.\n\n### Longevity\n\n- The location_changed function used to set max_damage to 4000 and then to 6000 or 8000 on every block moved, for each of the six slots.\n- Now it sets the final value straight away (level 1 = 4000, level 2 = 6000, level 3 = 8000) and only when the item doesn't already have it. The end result on the item is the same.\n\n### Undying\n\n- The tick function used to reapply the death_protection component every tick. Now it skips the write when the item already has exactly that component. Which hand it checks first, and the return order, are unchanged.\n\n### Void Walker\n\n- ee:void_walker/save used to copy the whole player into storage to read their position. Now it summons a temporary marker at the player's position, reads Pos from it with the same scale (×10), and removes it. The saved coordinates are identical.\n",
+"ench": [
+"air-jump",
+"bounce",
+"downfall",
+"grapple",
+"hover",
+"longevity",
+"parachute",
+"phantom-wings",
+"pole-vault",
+"shield-charge",
+"shockwave",
+"sleigh-ride",
+"slide",
+"snowboard",
+"speed-force",
+"undying",
+"updraft",
+"void-walker",
+"wall-jump",
+"warp-drive"
+]
+},
+{
+"v": "v9.7",
+"md": "# Enchantments Expansion v9.7 Changelog: Frostmas\n\nA limited Christmas event. The server owner starts and ends it. Every Frostmas enchantment goes from I to III, has its own ice-themed animations and works in PvP (never on you, or on players in creative or spectator).\n\n## Event control\n\n- `/function ee:event/frostmas/start` begins the event: global title, story message and the Frostmas Guide for everyone.\n- `/function ee:event/frostmas/stop` ends it. The Wintertrader leaves and Frosty mobs stop appearing. Enchantments and books you already have stay forever.\n- `/function ee:event/frostmas/status` shows the event state and quest progress.\n\n## The Wintertrader quest\n\nThe Bounty Master's friend is trapped in eternal ice next to him. The whole server shares the quest. Turn items in from the Bounty Master's menu.\n\n| Stage | Goal |\n| --- | --- |\n| 1. Chip the Ice | 256 ice + 128 snowballs |\n| 2. Packed Tight | 192 packed ice |\n| 3. Deep Freeze | 64 blue ice |\n| 4. Powder Run | 32 powder snow buckets |\n| 5. The Stray Hunt | Kill 100 strays and 10 polar bears |\n| 6. Thaw | Press [Thaw] and the Wintertrader is freed |\n\n## Frost Shards and Frosty mobs\n\n- At night about 1 in 3 hostile mobs becomes **Frosty**: aqua glow, ice helmet and snow particles. Extra Frosty mobs also spawn around players.\n- Killing a Frosty mob gives 1-3 **Frost Shards**, double in snowy biomes. Shards only drop while the event is on.\n- **Level up:** drop a stack of shards onto a Frostmas item on the ground.\n\n| Tier | Level II | Level III |\n| --- | --- | --- |\n| Normal | 16 | 32 |\n| Legendary | 32 | 48 |\n| Fusion | 32 | 48 |\n| Mythic | 48 | 64 |\n\n## Wintertrader shop\n\n| Trade | Price |\n| --- | --- |\n| Frost Heart | 64 shards |\n| Normal book | 32 shards |\n| Legendary book | 1 Frost Heart + 32 shards |\n| Mythic book | 4 Frost Hearts + 1 Prime Enchanted Echo Shard |\n\nTo enchant, drop the book onto the item on the ground. The book is used up.\n\n## 10 normal enchantments\n\n| Enchantment | Item | Effect (I/II/III) |\n| --- | --- | --- |\n| Gingerbread Guard 🐝 | Chestplate | Gingerbread shield absorbs a hit (4/8/12), grows back in 30/25/20 s |\n| Brain Freeze | Sword | The 5th hit in a row freezes the target for 1/1.5/2 s |\n| Ice Skates | Boots | Speed I/II/III on ice and snow, freezes water in a 2/3/4 radius |\n| Permafrost | Pickaxe/Shovel | Ice and snow drop themselves + 1/2/3 extra, Haste II |\n| Ice Fishing | Fishing Rod | 20/30/40% Frost Shards (during the event), 10/15/20% frozen gift |\n| Stocking Stuffer 🐝 | Leggings | 5/8/12% of kills drop a Christmas stocking |\n| Avalanche | Boots | No fall damage; landing from 4+ blocks blasts snow at enemies |\n| Cold Snap | Axe | Critical hits burst into ice shards (3/4/5 frost damage) |\n| Yeti Fur | Helmet | Immune to frost damage, Regeneration in snowy biomes; at III you can't be frozen |\n| Snowballer | Bow | Every 3rd arrow fires 6/8/10 icy snowballs |\n\n## 10 legendary enchantments\n\n| Enchantment | Item | Effect (I/II/III) |\n| --- | --- | --- |\n| Snowflake Shower 🐝 | Sword | 20%: a giant spinning snowflake damages everything around the target for 3 s |\n| Festive Blessing 🐝 | Chestplate | Kills heal you and nearby players |\n| Stinger Frost 🐝 | Crossbow | Bolts poison and freeze for 1/1.5/2 s |\n| Glacier Wall | Shield | Block while sneaking to raise a 5x3 ice wall for 8 s |\n| Ice Sculptor | Axe | Kills turn into an ice statue that explodes (4/6/8) |\n| Sleigh Ride | Elytra | Drops present bombs while gliding, sleigh-bell boost every 10 s |\n| Blizzard | Trident | Thrown trident starts a 6 s blizzard where it hits |\n| Northern Lights | Helmet | Night Vision at night, enemies glow, aurora above your head |\n| Icicle Lance | Bow | Arrows pierce 5 targets and burst into ice shards |\n| Glacial Smash | Mace | Smash attacks freeze everything within 5 blocks and raise ice spikes |\n\n## 5 Mythic enchantments\n\nThey don't count toward the 1 Mythic per item limit.\n\n| Mythic | Item | Ability | Cooldown |\n| --- | --- | --- | --- |\n| Polar Power 🐝 | Sword | +1 damage per kill (up to 10/15/20). **Q:** Polar Roar, a giant polar bear, 6 + 2 per stack in 10 blocks | 90 s |\n| Snow Machine 🐝 | Chestplate | **Look up + double sneak:** 8-block zone that freezes enemies and regenerates you | 2 min |\n| Absolute Zero | Helmet | **Look up + double sneak:** freezes everything within 25 blocks for 6 s, 8/10/12 damage when they thaw | 3 min |\n| Yeti Call | Leggings | **Look up + double sneak:** giant Yeti ally for 45 s that throws ice boulders | 3 min |\n| Frozen Comet | Trident | **Q:** a giant ice comet crashes where you look, 15/20/25 damage + freeze | 2 min |\n\n## 5 fusions (2 Frostmas books on the ritual altar)\n\n| Fusion | Recipe | Effect |\n| --- | --- | --- |\n| Shatter | Brain Freeze + Cold Snap | Freezes on the 3rd hit; hitting a frozen target does triple damage |\n| Gingerbread House 🐝 | Gingerbread Guard + Yeti Fur | When the shield breaks, a gingerbread house: Resistance III + Regeneration II for 5 s |\n| Snowboard | Ice Skates + Avalanche | Both in one + snowboard tricks on snow and ice |\n| Santa's Sack | Stocking Stuffer + Ice Fishing | Kills and catches drop sacks with gifts, shards and even books |\n| Thundersnow | Brain Freeze + Snowflake Shower | Every freeze calls down lightning (6/8/10, no fire) |\n\n## 5 combos\n\n- **Beesmas Feast** 🐝 (Polar Power + Festive Blessing): at 10 stacks, kills fully heal the whole group.\n- **Ice Rink** (Snow Machine + Ice Skates): Speed IV inside the zone.\n- **Present Drop** (Sleigh Ride + Stocking Stuffer): present bombs drop real gifts.\n- **Aurora Storm** (Northern Lights + Snowflake Shower): aurora-colored snowflake that deals double damage.\n- **Glacier Fortress** (Glacier Wall + Absolute Zero): the wall rises in a ring around you.\n\n## Protection and Frozen Memory\n\n- Frostmas items and books never despawn, can't burn, are immune to explosions and come back to you from the void.\n- **Frozen Memory:** every Frostmas book you get is saved to your name with the level you reached. If you lose it, the Bounty Master gives it back, even after the event: Normal 15 levels, Legendary and Fusion 30 levels, Mythic 1 Prime Enchanted Echo Shard.\n\n## Frostmas Guide\n\nA separate book (Frostmas Guide) with the story, quests, prices, leveling, protection, all 30 enchantments and the combos. Everyone gets it when the event starts, and you can ask the Bounty Master for it again.\n",
+"ench": [
+"absolute-zero",
+"avalanche",
+"blizzard",
+"brain-freeze",
+"cold-snap",
+"festive-blessing",
+"frozen-comet",
+"gingerbread-guard",
+"gingerbread-house",
+"glacial-smash",
+"glacier-wall",
+"ice-fishing",
+"ice-sculptor",
+"ice-skates",
+"icicle-lance",
+"northern-lights",
+"permafrost",
+"polar-power",
+"santas-sack",
+"shatter",
+"sleigh-ride",
+"snow-machine",
+"snowballer",
+"snowboard",
+"snowflake-shower",
+"stinger-frost",
+"stocking-stuffer",
+"thundersnow",
+"vision",
+"yeti-call",
+"yeti-fur"
+]
+},
+{
+"v": "v9.6",
+"md": "# Enchantments Expansion v9.6 Changelog\n\n10 Mythic, 10 fusions, 8 combos and 15 ritual enchantments, each with its own particles, sounds and effects. Everything that attacks also works in PvP.\n\n## 10 new Mythic\n\nThey join the Mythic contract pool (one contract every 10 days). Weapons and tools activate with **Q**; armor with **look up + double-tap sneak**. Each one has a cooldown bar.\n\n| Enchantment | Item | Ability | Cooldown |\n| --- | --- | --- | --- |\n| Ultrakiller | Sword | For 10 s every hit takes **25% of the target's max health** as true damage. Works on bosses | 3 min |\n| Death Sentence | Hoe | Marks everything within 20 blocks with a skull. After 5 s, those under half health die instantly; the rest lose half their health (bosses never die from it) | 3 min |\n| ARISE | Chestplate | Up to 15 mobs you killed in the last minute rise around you as Shadow Soldiers for 45 s | 3 min |\n| Apex Predator | Helmet | 30 s: everyone within 64 blocks glows through walls, Speed II, every kill fully heals you and adds 5 s | 3 min |\n| Hail of Arrows | Bow | 60 homing arrows rain from the sky on every enemy within 30 blocks | 2 min |\n| Tunnel Bore | Pickaxe | Drills a 5x5 tunnel 50 blocks forward; everything goes to your inventory. Never breaks bedrock | 2 min |\n| Deforest | Axe | Chops every tree within 20 blocks at once. You get all the logs plus saplings to replant | 2 min |\n| Limit Break | Leggings | 20 s: all your cooldowns recharge 5x faster (Mythic too), Speed III, Haste III, Strength II | 4 min |\n| Monster Magnet | Boots | Pulls every hostile mob within 48 blocks to you; Resistance III for 10 s | 2 min |\n| Black Market | Brush | A mysterious merchant appears for 60 s with overpowered trades (totems, netherite, enchanted golden apples, Mending, Elytra...) | 10 min |\n\n## 10 new fusions (2 books on the altar)\n\n| Fusion | Recipe | What it does |\n| --- | --- | --- |\n| Piñata | Double Hit + Treasure Hunter | Every 10th hit on the same mob makes it burst into random loot and confetti |\n| Domino | Ricochet + Poisoning | Arrow kills explode and hurt the mobs around; if one dies it explodes too, in a chain |\n| Magnet Fist | Magnetic + Gravity | Your hits yank every nearby enemy toward the one you hit |\n| Ghost Hunter | Spectral + Necromancer | Every kill releases a ghost that hunts nearby enemies for 10 s |\n| Gambler | XP Boost + Reach | Every kill rolls a die: 1 nothing, 6 a jackpot of diamonds and XP |\n| Pinball | Bounce + Anti Knockback | When hit you bounce away like a pinball and damage everything you crash into |\n| Hot Potato | Fangs + Frenzy | Stick a hot potato on an enemy, pass it on with your next hits; after 5 s it explodes on whoever has it |\n| Balloon | Leaping + Shockwave | 1 in 5 hits ties a balloon to the enemy and it floats away |\n| Copycat | Mirror + Echolocation | When a mob hurts you, you copy its power for 15 s (spider climb, creeper explosion, enderman teleport...) |\n| Portal Punch | Portal + Attack Speed | 15% of hits teleport the enemy 15 blocks straight up |\n\n## 8 combos\n\n| Combo | Requirement | What it does |\n| --- | --- | --- |\n| Kinetic Bash | Kinetic + Shield Charge | Your charge releases all the stored Kinetic energy as true damage on everything it hits |\n| Parkour | Pole Vault + Slide | Land a vault and sneak to slide out at full speed, even without sprinting |\n| Chicken Jockey | Rodeo on a Polymorph chicken | You ride the chicken and it flies |\n| Gunship | Hover + Ballista | While hovering, every Ballista lance fires 3 lances |\n| Yeet | Telekinesis + Executioner axe in your inventory | Thrown mobs under 25% health explode when they land |\n| Zipline | Grapple + Slide | When the grapple pull ends you slide out with Speed III |\n| Berserk Pact | Blood Pact + Last Stand | During Last Stand, Blood Pact deals triple damage and costs no health |\n| Javelin | Pole Vault + Momentum sword in your inventory | After a vault, your next sword hit has full Momentum |\n\n## 15 new ritual enchantments (evolve I to III)\n\n| Enchantment | Item | Catalyst | What it does |\n| --- | --- | --- | --- |\n| Stylish | Sword | Jukebox | Devil May Cry style meter: chain hits without getting hurt to rank D, C, B, A, S, SSS. Higher rank, more damage |\n| Juggler | Mace | Honey Block | Enemies in the air bounce back up with each hit; the juggle counter adds damage |\n| Home Run | Axe | Bone Block | Sprinting hit sends the mob flying 10/20/30 blocks like a baseball |\n| Echo Shot | Bow | Goat Horn | Each arrow is followed by 1/2/3 ghost echo arrows |\n| Finale | Crossbow | Firework Rocket | Mobs killed by a bolt shoot up like a firework and explode, hurting enemies around |\n| Kinetic | Shield | Piston | Blocked damage is stored as energy (4/7/10); your next hit releases it as true damage |\n| Disguise | Chestplate | Rotten Flesh | While you sneak, hostile mobs lose track of you |\n| Glide Cape | Chestplate | White Banner | Hold jump while falling to glide without an Elytra |\n| Familiar | Helmet | Soul Lantern | 1/2/3 spirit familiars follow you and attack your enemies |\n| Spotter | Helmet | Eye of Ender | Look at a mob or player for 1 s to mark it glowing for 5/8/12 s |\n| Haggler | Helmet | Emerald Block | Near villagers: Hero of the Village I/II/III for better prices |\n| Wall Jump | Boots | Slime Block | In the air next to a wall, press jump to kick off it (1/2/3 times) |\n| Buried Treasure | Shovel | Map | Digging dirt, sand or gravel has a 2/4/6% chance to dig up treasure |\n| Double Catch | Fishing Rod | Salmon | 15/30/45% chance to catch a second fish or treasure |\n| Collector | Sword | Egg | Mobs have a 1/2/3% chance to drop their spawn egg (not bosses) |\n\n## Other changes\n\n- **Enchantments Guide:** volumes now hold 100 pages so the normal enchantments still fit in Volumes I-III, and the sealed Volume IV now covers all 40 Mythic.\n- **New true damage type:** Ultrakiller, Death Sentence and Kinetic deal real true damage that ignores armor, protection, Resistance and hit cooldowns.\n",
+"ench": [
+"anti-knockback",
+"apex-predator",
+"arise",
+"attack-speed",
+"ballista",
+"balloon",
+"black-market",
+"blood-pact",
+"bounce",
+"buried-treasure",
+"collector",
+"copycat",
+"death-sentence",
+"deforest",
+"disguise",
+"domino",
+"double-catch",
+"double-hit",
+"echo-shot",
+"echolocation",
+"executioner",
+"familiar",
+"fangs",
+"finale",
+"frenzy",
+"gambler",
+"ghost-hunter",
+"glide-cape",
+"grapple",
+"gravity",
+"haggler",
+"hail-of-arrows",
+"home-run",
+"hot-potato",
+"hover",
+"juggler",
+"kinetic",
+"last-stand",
+"leaping",
+"limit-break",
+"magnet-fist",
+"magnetic",
+"mirror",
+"momentum",
+"monster-magnet",
+"necromancer",
+"pinata",
+"pinball",
+"poisoning",
+"pole-vault",
+"polymorph",
+"portal",
+"portal-punch",
+"reach",
+"ricochet",
+"rodeo",
+"shield-charge",
+"shockwave",
+"slide",
+"spectral",
+"spotter",
+"stylish",
+"telekinesis",
+"treasure-hunter",
+"tunnel-bore",
+"ultrakiller",
+"wall-jump",
+"xp-boost"
+]
+},
+{
+"v": "v9.5",
+"md": "# Enchantments Expansion v9.5 Changelog\n\n## Fixes\n\n- **Quiet armor.** Every helmet, chestplate, leggings and boots a player wears now gets a silent equip sound. It works for leather, chainmail, iron, gold, diamond, netherite, copper and the turtle helmet. This is the same fix that silenced the Elytra in v7.3. The repeating \"putting armor on\" sound can't happen anymore, whatever causes it.\n  - It is applied once per piece, about 1 second after you put it on.\n  - Side effect: equipping armor by hand is silent too.\n\n## New\n\n- **Armor diagnostic for admins:** `/function ee:debug/armor` turns on a monitor that writes in chat every time one of your armor pieces changes, with the slot and the tick. Run it again to turn it off. If the sound still happens, this shows whether the item really changes (datapack) or not (likely a client mod).\n",
+"ench": []
+},
+{
+"v": "v9.4",
+"md": "# Enchantments Expansion v9.4 Changelog\n\n## Fixes\n\n- **Repeating armor equip sound.** Some mobs controlled by the pack got their data refreshed over and over. Every refresh makes Minecraft play the equip sound of their armor again. It sounded like someone putting a helmet on nonstop.\n  - **Legion clones** wear your head as a helmet and were refreshed every half second. They now only update when they switch between fighting and waiting next to you.\n  - **Dominion mobs** had the same problem. Same fix.\n  - **Telekinesis** refreshed the lifted mob every tick. Now it only changes the mob when you grab it and when you throw it.\n",
+"ench": [
+"dominion",
+"legion",
+"telekinesis"
+]
+},
+{
+"v": "v9.3",
+"md": "# Enchantments Expansion v9.3 Changelog\n\n## Fixes\n\n- **Leviathan no longer kills you.** The beast is so big that you sat more than 6 blocks from its center, so the pack thought you had dismounted. It then removed the beast by sending it into the void with you still riding it. Now:\n  - It checks whether you are actually riding it.\n  - When it disappears, it always drops you off first.\n  - When you get off, you get 15 s of Slow Falling and 3 s of full Resistance.\n\n## Mythic buffs\n\n| Enchantment | Before | Now |\n| --- | --- | --- |\n| Excalibur | 40 damage, 6 blocks, 3 min | **60 damage, 8 blocks, 2 min** |\n| Omnislash | 8 enemies, 15 each, 2 min | **10 enemies, 22 each, 90 s** |\n| Domain Expansion | 10 s, 3 per hit, 4 min | **15 s, 5 per hit, 3 min** |\n| Whirlwind | 5 s, 6 per hit, 90 s | **7 s, 9 per hit, 60 s** |\n| Earthsplitter | 25 blocks, 18 damage, 3 min | **35 blocks, 28 damage, 2 min** |\n| Skyfall | 20 blocks, 3 min | **25 blocks, enemies fly higher, 2 min** |\n| Gungnir | 40 damage, 40 blocks, 2 min | **60 damage, 50 blocks, 90 s** |\n| Abyssal Dome | 12 s, 4 drown damage, 3 min | **15 s, 6 drown damage, 2 min** |\n| Leviathan | 20 s, beam 8, 4 min | **30 s, beam 14, 3 min** |\n| Prism Beam | 4 per hit, 2 min | **6 per hit, 90 s** |\n| Eclipse | 10 s, 2 min | **15 s, adds Strength for you and Weakness II for enemies, 90 s** |\n| Minigun | normal arrows, 90 s | **heavy arrows (more damage), 60 s** |\n| Core Drill | 9x9x9, 2 min | **11x11x11, 60 s** |\n| Tectonic Wall | 6 damage, 45 s | **10 damage, 30 s** |\n| Gaia's Blessing | 5 min | **3 min** |\n| Kraken Call | 6 enemies, 14 damage, 2 min | **8 enemies, 22 damage, 90 s** |\n| Restoration | 10 min | **5 min** |\n| Sanctuary Dome | 8 s, 3 min | **12 s, 2 min** |\n| Warp Drive | 10 damage, 60 s | **16 damage, faster, 40 s** |\n| Dominion | 1 mob, 30 s, 3 min | **2 mobs, 45 s, stronger, 2 min** |\n| Medusa's Gaze | 6 s, 3 min | **8 s, 2 min** |\n| Pandora's Box | 2 min | **60 s** |\n| Titan Form | 20 s, stomp 4, 4 min | **30 s, stomp 7, 3 min** |\n| Supernova | 50 damage, 12 blocks, 5 min | **75 damage, 15 blocks, 4 min** |\n| Legion | 4 clones, 30 s, 4 min | **6 tougher clones, 45 s, 3 min** |\n| Juggernaut | 15 s, 10 damage, 3 min | **20 s, 16 damage, 2 min** |\n| Speed Force | 15 s, afterimages 4, 3 min | **20 s, afterimages 7, 2 min** |\n| Shadow Realm | 8 s, +25 damage, 2 min | **10 s, +40 damage, 90 s** |\n| Zero-G | 60 s, 3 min | **90 s, 2 min** |\n| Skywalker | 30 s, 2 min | **45 s, 60 s** |\n",
+"ench": [
+"abyssal-dome",
+"core-drill",
+"domain-expansion",
+"dominion",
+"earthsplitter",
+"eclipse",
+"excalibur",
+"gaias-blessing",
+"gungnir",
+"juggernaut",
+"kraken-call",
+"legion",
+"leviathan",
+"medusas-gaze",
+"minigun",
+"omnislash",
+"pandoras-box",
+"prism-beam",
+"restoration",
+"sanctuary-dome",
+"shadow-realm",
+"skyfall",
+"skywalker",
+"speed-force",
+"supernova",
+"tectonic-wall",
+"titan-form",
+"warp-drive",
+"whirlwind",
+"zero-g"
+]
+},
+{
+"v": "v9.2",
+"md": "# Enchantments Expansion v9.2 Changelog\n\n## New\n\n- **Enchantments Guide Volume IV (Mythic).** The 30 Mythic enchantments now have their own book, with pages explaining:\n  - how to activate the abilities,\n  - how Mythic contracts work,\n  - Mythic slots and the Prime Shard.\n- **Volume IV is sealed** until the first Mythic contract appears on the server:\n  - Before that, asking for the guide gives Volumes I-III and a message that Volume IV is still sealed.\n  - When the first Mythic contract appears, the whole server is told that Volume IV has been unsealed. From then on, the **[Guide Book]** button in `/trigger ee.menu` also gives Volume IV.\n\n## Changes\n\n- Mythic enchantments no longer appear in Volumes II-III. They are only in Volume IV.\n",
+"ench": []
+},
+{
+"v": "v9.1",
+"md": "# Enchantments Expansion v9.1 Changelog\n\n## Changes\n\n- **Prime Enchanted Echo Shard limit:** an item can take at most **2 Prime Shards**. That means up to **3 Mythic enchantments** per item.\n  - Dropping a third Prime Shard on the altar with that item does nothing. A message tells you the item is at the maximum, and you keep the shard.\n  - The Prime Shard and Mythic book descriptions now mention the limit.\n",
+"ench": []
+},
+{
+"v": "v9.0",
+"md": "# Enchantments Expansion v9.0 Changelog\n\nThe **Mythic** tier is here: 30 enchantments above Legendary, each with its own special ability. Every ability also works on players.\n\n## How Mythic works\n\n- **Where to get them:** only from Mythic hunter contracts. One Mythic contract appears every **10 Minecraft days**, for everyone.\n- **Global announcement:** when it appears, the whole server gets a chat message, a big title and thunder. A red beam rises from every Bounty Master for 15 seconds.\n- **Taking the contract:**\n  - It shows up as option **4. [MYTHIC]** in the Bounty Master menu.\n  - Each player can take it once.\n  - It **expires** when the next Mythic contract appears, after 10 days.\n- **Using the abilities:**\n  - **Weapons and tools:** press **drop (Q)** with the item in your hand. The item stays in your hand.\n  - **Armor and shield:** **look up and double-tap sneak**.\n  - **Warp Drive:** double-tap sneak while gliding.\n- **Cooldowns:** each ability has its own boss bar while the item is equipped.\n- **Activation:** every use shows a big title, a magic seal under your feet and a sound everyone nearby can hear.\n- **1 Mythic per item.** Mythic enchantments don't use normal enchantment slots.\n\n## Prime Enchanted Echo Shard\n\n- **Craft it:** drop **4 Mythic Contract Tomes + 1 Echo Shard** on the ritual altar. A 5-second cinematic plays and the whole server is told who forged it.\n- **Use it:** drop it on the altar next to an item to let that item hold **one more Mythic** enchantment.\n\n## Binding a Mythic tome\n\nBinding a Mythic tome at the altar plays a bigger animation: a magic circle with a hexagram, rising rings, a red beam to the sky, thunder and an explosion of particles. The whole server sees: *\"⚡ Player awakened the Mythic enchantment EXCALIBUR!\"*\n\n## The 30 Mythic enchantments\n\n| Enchantment | Item | Ability | Cooldown |\n| --- | --- | --- | --- |\n| Excalibur | Sword | A giant sword falls from the sky where you look: 40 damage in 6 blocks and a shockwave | 3 min |\n| Omnislash | Sword | You blink between up to 8 enemies, 15 damage each, untouchable. You return to where you started | 2 min |\n| Domain Expansion | Sword | A dark 15-block domain for 10 s: enemies take damage nonstop and get pulled back if they try to leave. Your hits heal you | 4 min |\n| Whirlwind | Axe | Spin like a tornado for 5 s, pulling in and slashing everything | 90 s |\n| Earthsplitter | Axe | A 25-block crack runs across the ground: 18 damage and enemies get stuck. Terrain is not changed | 3 min |\n| Skyfall | Mace | Gravity flips for enemies within 20 blocks: they shoot into the sky and crash down | 3 min |\n| Gungnir | Spear | A ghost spear hunts the strongest enemy within 40 blocks for 40 damage | 2 min |\n| Abyssal Dome | Trident | Magic water dome for 12 s: you swim fast and breathe, enemies drown and slow down. No real water is placed | 3 min |\n| Leviathan | Trident | Ride an abyssal beast (a giant Happy Ghast) through the sky for 20 s. Its beam blasts what you look at | 4 min |\n| Prism Beam | Bow | Rainbow laser for 4 s that follows your aim | 2 min |\n| Eclipse | Bow | Enemies within 30 blocks go blind. You get Night Vision, Invisibility and Speed for 10 s | 2 min |\n| Minigun | Crossbow | 40 arrows in 4 seconds wherever you aim | 90 s |\n| Core Drill | Pickaxe | Instantly mines a 9x9x9 area where you look. Drops fly to you. Never breaks bedrock | 2 min |\n| Tectonic Wall | Shovel | A 7x4 earth wall rises and launches enemies. It disappears after 10 s | 45 s |\n| Gaia's Blessing | Hoe | Every crop within 32 blocks grows to full and you are healed | 5 min |\n| Kraken Call | Fishing Rod | Tentacles grab up to 6 enemies, lift them and slam them down | 2 min |\n| Restoration | Brush | Fully repairs every item in your inventory and armor | 10 min |\n| Sanctuary Dome | Shield | Holy dome for 8 s: blocks projectiles, pushes others out, gives you Resistance and Regeneration | 3 min |\n| Warp Drive | Elytra | Blast forward at insane speed with a sonic trail that damages | 60 s |\n| Dominion | Helmet | The nearest mob fights for you for 30 s. The nearest player gets confused | 3 min |\n| Medusa's Gaze | Helmet | Enemies within 15 blocks turn to stone for 6 s and lose all of their armor | 3 min |\n| Pandora's Box | Helmet | 1 of 10 random powers: bees, healing, levitation, lightning, treasure, Godspeed, wolf pack, frozen time, fireworks... or a chicken party | 2 min |\n| Titan Form | Chestplate | 3 times bigger for 20 s: your steps shake the ground and you reach farther | 4 min |\n| Supernova | Chestplate | Charge 3 s, then explode for 50 damage in 12 blocks. You take no damage | 5 min |\n| Legion | Chestplate | 4 shadow clones with your face and your weapon fight for you for 30 s | 4 min |\n| Juggernaut | Leggings | 15 s unstoppable: fast, no knockback, you run over enemies | 3 min |\n| Speed Force | Leggings | 15 s at extreme speed: run on water, run up walls, afterimages hit enemies | 3 min |\n| Shadow Realm | Leggings | 8 s invisible and untouchable. Your first hit out of the shadows deals 25 extra damage | 2 min |\n| Zero-G | Boots | 60 s of moon gravity: giant jumps and no fall damage | 3 min |\n| Skywalker | Boots | 30 s walking on air on glass that fades. Sneak to go down | 2 min |\n\n## Mythic contracts (super hard)\n\n- **Kill:**\n  - The Wither 15 times, 12 Wardens, the Ender Dragon 6 times, 30 Elder Guardians.\n  - 5 Wardens **without wearing armor**.\n  - 150 Piglin Brutes in the Nether, 200 Evokers, 120 Ravagers.\n- **Bring:**\n  - 32 Nether Stars, 20 Netherite Blocks, 12 Heavy Cores, 6 Dragon Heads.\n  - 16 Enchanted Golden Apples, 10 Beacons, 64 Emerald Blocks.\n- **Reward:** a Mythic Contract Tome. Completing one is always announced to the whole server.\n\n## For admins\n\n- `/function ee:mythic/force` makes a Mythic contract appear right away, useful for testing.\n",
+"ench": [
+"abyssal-dome",
+"core-drill",
+"domain-expansion",
+"dominion",
+"earthsplitter",
+"eclipse",
+"excalibur",
+"gaias-blessing",
+"gravity",
+"gungnir",
+"juggernaut",
+"kraken-call",
+"legion",
+"leviathan",
+"medusas-gaze",
+"minigun",
+"omnislash",
+"pandoras-box",
+"prism-beam",
+"restoration",
+"sanctuary-dome",
+"shadow-realm",
+"skyfall",
+"skywalker",
+"speed-force",
+"supernova",
+"tectonic-wall",
+"titan-form",
+"vision",
+"warp-drive",
+"whirlwind",
+"zero-g"
+]
+},
+{
+"v": "v8.1",
+"md": "# Enchantments Expansion v8.1 Changelog\n\n## Fixes\n\n- **Time Warp works now.** The counter that tracks how many seconds of positions it has recorded started out empty and never went up. Time Warp waits for 5 seconds of recordings before it can fire, so it never fired.\n  - It now starts counting about 6 seconds after you put the helmet on.\n  - Below 5 hearts it sends you back to where you stood 5 seconds ago, with at least 2 hearts back.\n  - Cooldown: 5 min.\n- **Time Warp rewind restored.** v8.0 changed which recorded position it loads, which only rewound you 4 seconds. It rewinds the full 5 seconds again.\n- **Bunny Hop:** the speed stack had the same empty-counter problem and could take a moment to start working. It now counts from the first jump.\n",
+"ench": [
+"bunny-hop",
+"time-warp"
+]
+},
+{
+"v": "v8.0",
+"md": "# Enchantments Expansion v8.0 Changelog\n\nThis update adds 10 ritual enchantments, the third batch of 30 contract enchantments (80 of 100 done), 15 new hunter contracts and a Time Warp fix. Every new enchantment that hits or affects others also works on players.\n\n## Fixes\n\n- **Time Warp works now.** It was rewinding you to where you stood 1 second ago instead of 5, so it barely moved you or healed you. It also only fired under 2.5 hearts, so one strong hit usually killed you first. Now it fires below 5 hearts, really sends you back 5 seconds and always gives you at least 2 hearts back.\n\n## New ritual enchantments (craftable at the altar, evolve I to III)\n\n| Enchantment | Item | Catalyst | What it does |\n| --- | --- | --- | --- |\n| Rodeo | Fishing Rod | Saddle | Hook a mob and reel in to ride it (5/10/15 s). It can't hurt you while you ride it. Hooked players get Slowness and can't jump. |\n| Shrink Ray | Bow / Crossbow | Fermented Spider Eye | Arrows shrink the target to half size and halve its damage (6/9/12 s). Works on players. |\n| Pocket Size | Helmet | Rabbit Hide | Look straight down and sneak 1 s to shrink and fit through 1-block gaps. Lv II: smaller and faster. Lv III: giant mode too. |\n| Boomerang | Axe | Copper Ingot | Press drop (Q) with the axe in hand to throw a ghost copy that comes back and hits everything (4/6/8 damage). The axe stays in your hand. |\n| Alchemist | Chestplate | Brewing Stand | Potions you drink last 25%/50%/100% longer. |\n| Quiver | Shield | Spectral Arrow | Blocked arrows go to your inventory. Lv II can catch 2, Lv III can give spectral arrows. |\n| Torchlight | Pickaxe | Torch | Mining in the dark places a torch from your inventory every 12/10/8 blocks. |\n| Momentum | Sword | Redstone | The longer you sprint, the harder your next hit lands: up to +3/+5/+7 damage. |\n| Pole Vault | Spear | Bamboo | Charge the spear while moving forward and press jump to vault high and far, with no fall damage. |\n| Chroma | Brush | White Dye | Brushing wool, carpet, concrete, concrete powder, terracotta or stained glass changes its color. Sneak to go backwards. |\n\n## New contract enchantments (batch 3)\n\n### Rare\n\n| Enchantment | Item | What it does |\n| --- | --- | --- |\n| Lasso Bolt | Crossbow | Bolts tie the target to you for 8 s and drag it back if it runs. Works on players. |\n| Yoink | Fishing Rod | Steals the item a mob is holding, or a piece of its armor. Hooked players drop what they hold. Cooldown 10 s. |\n| Looter | Axe | Mobs you hit drop all of their equipment when they die. |\n| Plunderer | Sword | Illagers drop 2-5 emeralds, raid captains drop an Ominous Bottle. Killing a player drops a 3 emerald bounty. |\n| Water Strider | Boots | Run on top of water. Sneak to sink. |\n| Bunny Hop | Boots | Chained sprint jumps stack speed up to Speed III. |\n| Rider's Bond | Leggings | Your mount gets Speed II, Jump Boost II and Regeneration. |\n| Waypoint | Helmet | Look straight up and sneak 2 s to place a beacon you see through walls (up to 3). Do it again next to one to pick it up. |\n| Insomnia Ward | Helmet | Phantoms within 24 blocks disintegrate, and their drops are yours. |\n| Featherwing | Elytra | Gliding repairs the Elytra instead of wearing it down. |\n\n### Epic\n\n| Enchantment | Item | What it does |\n| --- | --- | --- |\n| Telekinesis | Helmet | With an empty hand, sneak while looking at a mob or player to lift it (up to 5 s). Stop sneaking to throw it. Cooldown 8 s. |\n| Polymorph | Trident | 20% chance to turn a mob into a chicken for 6 s. Players become tiny and slow for 4 s. |\n| Swap Shot | Bow | Swap places with the mob or player your arrow hits. Cooldown 5 s. |\n| Recurve | Bow | Arrows that miss come back to your inventory, tipped arrows included. |\n| Silk Grasp | Pickaxe | Mine and keep spawners (with their mob) and budding amethyst. |\n| Blood Pact | Sword | While sneaking, each hit costs 1 heart and deals double damage. Never takes your last heart. |\n| Spectral Edge | Sword | Hits launch a ghost sword that flies 8 blocks for 6 damage. Cooldown 1.5 s. |\n| Shield Charge | Shield | Press jump while blocking to charge: 5 damage, knockback and Slowness. Cooldown 6 s. |\n| Hover | Elytra | In mid-air, sneak + jump to float in place for 3 s. Cooldown 10 s. |\n| Hive Mind | Chestplate | When hurt, 3 angry bees chase the attacker (players too). Cooldown 20 s. Bee Swarm reference. |\n\n### Legendary\n\n| Enchantment | Item | What it does |\n| --- | --- | --- |\n| Time Stop | Sword | Every 12th hit freezes every mob and player within 12 blocks for 4 s. |\n| Warden's Boom | Sword | Sneak 2 s and let go to fire a sonic boom: 16 damage (8 hearts) through armor in a 15 block line. Cooldown 3 min, with a cooldown bar. |\n| Dragon Roar | Helmet | Sneak + jump on the ground to roar: everything within 15 blocks is thrown away with Weakness II and Glowing for 10 s. Cooldown 90 s. |\n| Ballista | Crossbow | Every 5th bolt is a giant lance that pierces a 30 block line for 12 damage. |\n| Executioner | Axe | Instantly kills non-boss mobs below 25% health. +8 damage against players. |\n| Soul Eater | Chestplate | Kills give you the victim's power for 30 s: climb (spiders), fire immunity (blazes), teleport dodge (endermen), bounce with no fall damage (slimes), sneak to explode (creepers), and more. Player kills give Strength and Regeneration. |\n| Sentry | Bow | Press drop (Q) with the bow in hand to plant a turret that shoots mobs and players for 20 s. Cooldown 60 s. |\n| Last Stand | Leggings | At 2 hearts you become invincible for 8 s with Strength II. Kill 3 enemies to survive with half your health, or you die. Cooldown 10 min. |\n| Void Pocket | Pickaxe | With a full inventory, what you mine goes straight to your Ender Chest. |\n| Thousand Cuts | Spear | Each hit adds a bleeding mark. At 10 they burst for 20 damage and the target bleeds 5 more seconds. Works on players. |\n\n## Hunter contracts\n\n- 15 new contracts:\n  - **Rare:** 250 Silverfish, 300 Zombified Piglins in the Nether, 200 Cave Spiders, 250 Slimes, 24 Nautilus Shells, 20 Turtle Scutes.\n  - **Epic:** 150 Witches at night, 60 Creakings, 400 Pillagers with arrows, 16 Netherite Ingots, 6 Tridents.\n  - **Legendary:** 100 Evokers, 100 Piglin Brutes in the Nether, 16 Netherite Upgrade Templates, 4 Beacons.\n- Existing Legendary contracts are harder:\n  - Wither 8 times, 5 Wardens, Ender Dragon 3 times, 15 Elder Guardians, 60 Ravagers.\n  - 10 Nether Stars, 5 Heavy Cores, 8 Enchanted Golden Apples, 10 Netherite Blocks, 3 Dragon Heads, 10 Sniffer Eggs.\n- Contracts you already accepted keep working. New ones were added at the end of the list.\n",
+"ench": [
+"alchemist",
+"ballista",
+"blood-pact",
+"boomerang",
+"bunny-hop",
+"chroma",
+"dragon-roar",
+"executioner",
+"featherwing",
+"hive-mind",
+"hover",
+"insomnia-ward",
+"lasso-bolt",
+"last-stand",
+"looter",
+"momentum",
+"plunderer",
+"pocket-size",
+"pole-vault",
+"polymorph",
+"quiver",
+"recurve",
+"riders-bond",
+"rodeo",
+"sentry",
+"shield-charge",
+"shrink-ray",
+"silk-grasp",
+"soul-eater",
+"spectral",
+"spectral-edge",
+"swap-shot",
+"telekinesis",
+"thousand-cuts",
+"time-stop",
+"time-warp",
+"torchlight",
+"void-pocket",
+"wardens-boom",
+"water-strider",
+"waypoint",
+"yoink"
+]
+},
+{
+"v": "v7.4",
+"md": "# Enchantments Expansion v7.4 Changelog: Echo Shards in the anvil\n\nThe Enchanted Echo Shard can now be used in an anvil too.\n\n- **Enchanted Echo Shard:** inside, it is now an enchanted book that looks like an echo shard. It carries a hidden enchantment, Echo Slot.\n- **Anvil:** put the item on the left and the shard on the right. It costs 2 levels, and the item comes out with Echo Slot.\n- In less than half a second, the pack removes Echo Slot and gives the item +1 enchantment slot, with the shard animation. It works anywhere in your inventory.\n- **Altar:** dropping the shard next to the item on the altar still works the same.\n- **Old shards:** shards made before this version are normal echo shards and only work at the altar. Shards crafted from now on work in both.\n- The guide explains both ways to use it.\n",
+"ench": []
+},
+{
+"v": "v7.3",
+"md": "# Enchantments Expansion v7.3 Changelog: Silent Elytra\n\nElytra no longer play the equip sound while you fly.\n\n- **Fix:** gliding wears the Elytra down every second, and the game treats that as putting it on again, so the equip sound played every second.\n- **Fix:** the first time someone puts on an Elytra, the pack now swaps its equip sound for a silent one. It happens once per Elytra and lasts forever, even if it has no enchantments.\n- **Removed:** the v7.1 silencer, which cut the sound after it had started, is no longer needed.\n- Putting on an Elytra by hand is silent too. That is the only side effect.\n",
+"ench": []
+},
+{
+"v": "v7.2",
+"md": "# Enchantments Expansion v7.2 Changelog: Performance\n\nA performance version: it removes the most expensive NBT reads, which were causing the lag. Nothing changes in how the game plays.\n\n| Area | Before | Now |\n| --- | --- | --- |\n| Player health | Read the player's whole NBT (full inventory) 20 times per second | A health scoreboard that the game updates by itself |\n| Legendary item lines | Read health from NBT every tick while you held a Legendary | Use the same health scoreboard |\n| Ultimate while sneaking | Read the selected slot from NBT every tick | Uses predicates and `if items`, without NBT |\n| Item progress | One full read of the player for each value of each item, every 2 seconds | At most one copy of the player per tick, and everything is read from it |\n| Void Walker | 3 full reads every time you stepped on a new block | Reads the position from the same copy |\n| Time Warp, Recall and item owners | Full reads of the player | Read from the same copy |\n| Ritual altar | Checked the NBT of every item dropped in the world every second | First checks whether the item is on an altar (cheap), and only then which item it is, without NBT |\n",
+"ench": [
+"recall",
+"time-warp",
+"void-walker"
+]
+},
+{
+"v": "v7.1",
+"md": "# Enchantments Expansion v7.1 Changelog: Elytra sound\n\nElytra should no longer sound as if they were being put on and taken off all the time.\n\n- **Fix:** Parachute no longer uses the Elytra equip sound when it opens. It now sounds like cloth and a wing flap.\n- **Fix:** while someone glides with an Elytra, the equip sound is silenced for players within 32 blocks. Gliding wears the Elytra down every second, and the game can treat that as putting it on again.\n- Putting on an Elytra by hand on the ground still sounds normal.\n",
+"ench": [
+"parachute"
+]
+},
+{
+"v": "v7.0",
+"md": "# Enchantments Expansion v7.0 Changelog: Titles\n\nThe second batch of 25 contract enchantments, 14 new contracts and 75 titles you can equip and show in the player list.\n\n## Contract enchantments, batch 2 (25)\n\nThey only come as Contract Tomes from contracts and are applied at the altar. That makes 50 of the 100.\n\n| Enchantment | Rarity | Item | What it does |\n| --- | --- | --- | --- |\n| Forgefire | Rare | Pickaxe | Ores drop smelted (iron, gold and copper ingots; ancient debris as netherite scrap) and give a little XP |\n| Vein Sense | Rare | Pickaxe | Every 20 blocks mined, ores within 5 blocks glow through walls for 5 s, each in its own color |\n| Undertow | Rare | Trident | Hits pull mobs toward you |\n| Bulwark | Rare | Shield | Blocking a melee hit stuns the attacker for 1 s and pushes it back |\n| Iron Stomach | Rare | Helmet | Immune to Hunger; bad food no longer poisons you |\n| Bloodhound | Rare | Helmet | Whatever hits or shoots you glows for 10 s |\n| Updraft | Rare | Elytra | Sneak and jump on the ground to launch about 10 blocks up (every 10 s) |\n| Harvest Moon | Rare | Hoe | Harvesting gives XP and a 25% chance of a double harvest |\n| Prospector | Rare | Shovel | Digging dirt, sand or gravel can give gold nuggets, clay, flint and emeralds |\n| Barbed Hook | Rare | Fishing Rod | Reeling in a hooked mob or player deals 4 damage and pulls it hard |\n| Shadowstep | Epic | Sword | Sneak + hit teleports you behind the target (every 8 s) |\n| Siphon | Epic | Axe | Each hit steals a good effect from the target and gives it to you (up to 60 s) |\n| Echo Strike | Epic | Mace | Each hit repeats 1 s later for 5 sonic damage |\n| Impaler | Epic | Spear | 35% chance to pin the target for 2 s; your next hit on it deals 6 extra damage |\n| Cryo Bolt | Epic | Crossbow | Traps the target in an ice cage for 3 s and freezes it |\n| Tidal Wave | Epic | Trident | Throwing it while wet (water or rain) raises a wave that sweeps mobs away |\n| Overclock | Epic | Pickaxe | Every 50 blocks mined gives Haste V for 10 s |\n| Aegis Shell | Epic | Helmet | Every 30 s a golden shield charges and absorbs the next hit (up to 20 damage) |\n| Mirage | Epic | Chestplate | Below half health: invisibility and Speed II for 4 s (every 45 s) |\n| Frost Nova | Epic | Leggings | When you get hit, 20% chance to freeze every enemy within 5 blocks for 3 s |\n| Event Horizon | Legendary | Bow | Every 8th arrow opens a black hole that pulls in enemies for 4 s and then implodes for 12 damage |\n| Judgment | Legendary | Sword | Every 5th hit drops a sword of light: 15 damage to the target and 6 around it |\n| Undying Soul | Legendary | Chestplate | Below 2 hearts it saves you like a totem, without using one up (every 10 min) |\n| Recall | Legendary | Boots | Double-tap sneak while standing still to set an anchor; do it again to return to it (same dimension, every 60 s) |\n| Storm Lord | Legendary | Trident | In a storm, each throw calls lightning without burning the loot; while wet you get Strength I and Speed II |\n\nIf you have both Blink and Recall, Blink doesn't activate while you stand still, so they don't clash.\n\n## New contracts (14)\n\nThere are now 52 contracts, and they can reward any of the 50 contract enchantments.\n\n| Rarity | Contract |\n| --- | --- |\n| Rare | Kill 80 Bogged |\n| Rare | Kill 100 Strays |\n| Rare | Kill 150 Husks |\n| Rare | Kill 100 Hoglins in the Nether |\n| Rare | Bring 32 Echo Shards |\n| Rare | Bring 48 Breeze Rods |\n| Epic | Kill 250 Piglins |\n| Epic | Kill 100 Ghasts |\n| Epic | Bring 10 Ominous Trial Keys |\n| Epic | Bring 16 Diamond Blocks |\n| Epic | Bring 32 Golden Apples |\n| Legendary | Kill 40 Ravagers |\n| Legendary | Bring 2 Dragon Heads |\n| Legendary | Bring 6 Sniffer Eggs |\n\n## Titles (75)\n- Titles show in the player list (Tab), above your head and in chat, with gradient colors.\n- Open them with `/trigger ee.menu` → 🏆 Titles. Unlocked titles are in color and you equip them with a click. Locked ones are gray, and hovering over them tells you how to get them.\n- You can only wear one at a time. Unlocking one is announced to everyone.\n- Title stats (kills per mob, distance, time played and so on) start counting when v7.0 is installed. Titles based on vanilla advancements or on what the pack already saved (contracts, evolutions) count what you already had.\n- Titles use scoreboard teams, so they can clash with another mod or plugin that also puts players in teams.\n\n| Title | How to unlock it |\n| --- | --- |\n| ⚔ Duelist | Defeat 1 player |\n| ⚔ Champion | Defeat 10 players |\n| 👑 Warlord | Defeat 50 players |\n| 👑 Tyrant | Defeat 150 players |\n| 🗡 Slayer | Kill 500 mobs |\n| 🗡 Executioner | Kill 2,500 mobs |\n| ☠ The Reaper | Kill 10,000 mobs |\n| 🧟 Zombie Hunter | Kill 300 zombies |\n| 🦴 Bonecrusher | Kill 300 skeletons |\n| 💥 Creeper Bane | Kill 200 creepers |\n| 🕷 Arachnophobe | Kill 200 spiders |\n| 👁 Endwalker | Kill 300 endermen |\n| 🔥 Blaze Runner | Kill 200 blazes |\n| 👻 Ghastbuster | Kill 50 ghasts |\n| 🌙 Night Terror | Kill 100 phantoms |\n| 🛡 Raid Breaker | Win 5 raids |\n| 🪓 Illager's Doom | Kill 20 evokers |\n| 🧪 Witch Hunter | Kill 50 witches |\n| 🔱 Deep Diver | Kill 50 guardians |\n| 📦 Shulker Cracker | Kill 100 shulkers |\n| 🌪 Storm Chaser | Kill 50 breezes |\n| 🐷 Brute Force | Kill 20 piglin brutes |\n| 🌲 Nightmare Logger | Kill 25 creakings |\n| 🐉 Dragonslayer | Kill the Ender Dragon |\n| 🐉 Dragon Lord | Kill the Ender Dragon 5 times |\n| 💀 Witherbane | Kill the Wither |\n| 💀 Wither Lord | Kill the Wither 5 times |\n| 👁 Wardenbreaker | Kill a Warden |\n| 🌑 Abyss King | Kill 5 Wardens |\n| 🌊 Tide Breaker | Kill 3 Elder Guardians |\n| 🏹 Monster Hunter | Get the Monsters Hunted advancement |\n| ☠ Bounty Hunter | Complete 5 hunter contracts |\n| ☠ Headsman | Complete 25 hunter contracts |\n| ☠ Grim Collector | Complete 75 hunter contracts |\n| ✪ Legend of the Hunt | Complete 3 Legendary contracts |\n| ✪ Bounty Master's Favorite | Complete 10 Legendary contracts |\n| ✦ Apprentice | Evolve an enchantment |\n| ✦ Enchanter | Evolve 10 enchantments |\n| ✦ Archmage | Max out 10 enchantments |\n| ✦ Arcane Sovereign | Max out 30 enchantments |\n| ★ Legendary | Hold a Legendary item |\n| ⚡ Ultimate Power | Use 25 ultimates |\n| 📖 Spellbinder | Enchant 50 items at a table |\n| ⌛ Unkillable | Be saved 10 times by Time Warp, Undying Soul or Second Wind |\n| ✚ Death Cheater | Use 10 Totems of Undying |\n| ⛺ Survivor | Play for 24 hours |\n| 🎖 Veteran | Play for 100 hours |\n| 💔 Glass Cannon | Die 100 times |\n| 🛡 Tank | Take 50,000 damage |\n| 🩸 Bloodthirsty | Deal 100,000 damage |\n| 🥾 Wanderer | Walk 100 km |\n| 🌍 Globetrotter | Walk 1,000 km |\n| 🪽 Sky Captain | Fly 100 km with an Elytra |\n| ⚓ Mariner | Swim 10 km |\n| 🧭 Adventurer | Visit every biome (Adventuring Time) |\n| 🌌 Voidwalker | Enter an End Gateway |\n| 🔥 Nether Lord | Visit every Nether biome |\n| 🗝 Trial Master | Open an Ominous Vault |\n| 🏺 Archaeologist | Craft a pot from four sherds |\n| 💎 Diamond Hands | Mine 500 diamond ores |\n| ♛ Netherite King | Mine 64 ancient debris |\n| 💰 Emerald Baron | Trade 300 times with villagers |\n| 🎣 Angler King | Catch 500 fish |\n| 🐄 Rancher | Breed 500 animals |\n| 🛏 Dream Seeker | Sleep 100 times |\n| 🦘 Kangaroo | Jump 100,000 times |\n| 🔮 Pearl Jumper | Throw 500 ender pearls |\n| 🚀 Rocketeer | Use 1,000 firework rockets |\n| 🐝 Bee Swarm Veteran | Harvest honey safely (Bee Our Guest) |\n| 🍯 Honey Maker | Drink 100 honey bottles |\n| 👑 Royal Jelly | Move a bee nest with bees (Total Beelocation) |\n| 🐥 Mondo Chick Slayer | Kill 250 chickens |\n| 🌻 Sunflower Field Farmer | Break 128 sunflowers |\n| 😈 Vicious Bee | Kill 50 bees |\n| 🌟 The Chosen One | Unlock 50 other titles |\n",
+"ench": [
+"aegis-shell",
+"angler",
+"archaeologist",
+"barbed-hook",
+"blink",
+"bloodhound",
+"bulwark",
+"collector",
+"cryo-bolt",
+"echo-strike",
+"event-horizon",
+"executioner",
+"forgefire",
+"frost-nova",
+"harvest-moon",
+"impaler",
+"iron-stomach",
+"judgment",
+"mirage",
+"overclock",
+"prospector",
+"reaper",
+"recall",
+"second-wind",
+"seeker",
+"shadowstep",
+"siphon",
+"storm-lord",
+"tidal-wave",
+"time-warp",
+"undertow",
+"undying",
+"undying-soul",
+"updraft",
+"vein-sense"
+]
+},
+{
+"v": "v6.6",
+"md": "# Enchantments Expansion v6.6 Changelog: Daily contracts\n\nThe Bounty Master's contracts now really change every Minecraft day.\n\n- **Fix:** days were counted with an internal tick counter, so they only changed after 20 real minutes of play. Sleeping or using `/time set day` didn't count.\n- **Fix:** the pack now reads the world clock. Every sunrise counts as a new day, whether it comes naturally, by sleeping or with `/time set day`.\n- At sunrise, players without an active contract get the message \"New hunter contracts are waiting at the Bounty Master.\"\n- New contracts appear the next time you click the Bounty Master. If you have an active contract, you have to finish or abandon it first.\n",
+"ench": []
+},
+{
+"v": "v6.5",
+"md": "# Enchantments Expansion v6.5 Changelog: Contract Tomes\n\nContracts ask for more, the Bounty Master arrives with a cinematic summoning, and rewards are now Contract Tomes that can only be applied at the altar.\n\n## Bounty Master\n- The summoning now lasts about 5 seconds: a ring of soul fire closes in on the altar, a column of smoke rises, Warden hearts beat and nearby players are left in darkness.\n- It ends with thunder and an explosion of souls and totems, and the Bounty Master appears facing the player. The title \"☠ BOUNTY MASTER ☠ – The hunt begins\" shows, and a red and gold spiral surrounds him.\n- The cost is the same: drop a lectern on the ritual altar with 20 levels.\n\n## Harder contracts\n\nAll 38 contracts went up between 1.5 and 2 times. A contract you had already accepted keeps its old goal.\n\n| Rarity | Examples (before → now) |\n| --- | --- |\n| Rare | Wither Skeletons in the Nether 40 → 75, Blazes 50 → 100, Zombies 120 → 200, Skeletons with arrows 50 → 80, Wither Skeleton skulls 3 → 6, Blaze Rods 64 → 128 |\n| Epic | Piglin Brutes 8 → 15, Evokers 8 → 12, Ravagers 6 → 10, Endermen 150 → 300, Ancient Debris 16 → 32, Totems 6 → 10 |\n| Legendary | Wither 3 → 5 times, Wardens 2 → 3, Ender Dragon 1 → 2 times, Nether Stars 4 → 6, Heavy Cores 2 → 3 |\n\n## Contract Tomes\n- Contracts now give Contract Tomes instead of enchanted books. The tome says what the enchantment does and which items it works on.\n- Tomes don't work in an anvil. Drop the tome together with the item on the ritual altar, and the enchantment is applied there.\n- The item needs a free enchantment slot and has to be the right type. If not, the altar tells you what is missing.\n- **Animation:** the item floats over the altar inside a double green and gold spiral, the runes gather, a ring of light closes in and it ends in an explosion of totems with the message \"✪ (enchantment) has been bound!\".\n- If an item ends up with more enchantments than it can hold, the extra contract enchantment comes back as a tome.\n- The Hunter Contracts chapter of the guide explains the tomes and how to use them at the altar.\n- Contract books earned from v6.0 to v6.4 still work in the anvil.\n",
+"ench": []
+},
+{
+"v": "v6.4",
+"md": "# Enchantments Expansion v6.4 Changelog: Downfall attack charge\n\nLanding with Downfall no longer resets your weapon's attack charge.\n\n- **Fix:** on landing, Downfall gave you Mining Fatigue level 128 for 1 second so it wouldn't trigger twice. That effect also dropped your attack speed to almost zero, so the sword had to charge again.\n- **Fix:** it now uses an internal 1-second counter that doesn't affect the player. Your weapon stays charged when you land.\n",
+"ench": [
+"downfall"
+]
+},
+{
+"v": "v6.3",
+"md": "# Enchantments Expansion v6.3 Changelog: Downfall durability\n\nDownfall no longer wears out your boots so fast.\n\n- **Fix:** each Downfall hit had a 25% chance to remove 5% of the boots' maximum durability (about 24 points on netherite). Each hit now costs 1 durability point.\n- **Fix:** Unbreaking now reduces the wear from Downfall, and boots break normally when they reach 0.\n",
+"ench": [
+"downfall"
+]
+},
+{
+"v": "v6.2",
+"md": "# Enchantments Expansion v6.2 Changelog: Armor sound\n\nEnchanted armor no longer sounds as if it were being put on and taken off all the time.\n\n- **Fix:** armor progress was saved every 2 seconds, and each save played the equip sound for every nearby player. It is now saved every 30 seconds.\n- **Fix:** armor with an enchantment that was already maxed out or ready to evolve was still rewritten every 2 seconds. It is no longer touched.\n- **Fix:** the sound silencer now also acts on the next tick, which is when the game plays the sound.\n- The percentage bar of armor enchantments (for example, while walking with boots) updates every 30 seconds instead of every 2. Weapons and tools don't change.\n",
+"ench": []
+},
+{
+"v": "v6.1",
+"md": "# Enchantments Expansion v6.1 Changelog: Ultimates fix\n\nLegendary items with an ultimate no longer block the offhand or the spear's charge.\n\n- **Fix:** an item with an ultimate kept you from using a shield or other offhand items. They now work normally.\n- **Fix:** a spear with an ultimate couldn't do its charge attack. It now charges normally.\n- The ultimate only gets ready while you sneak: sneak + right-click uses it as before. When you aren't sneaking, the item works like a normal one.\n- Items from earlier versions fix themselves the first time you hold them.\n",
+"ench": []
+},
+{
+"v": "v6.0",
+"md": "# Enchantments Expansion v6.0 Changelog: Hunter contracts\n\n10 new enchantments, the Bounty Master with very hard contracts, and the first batch of 25 contract enchantments (of 100).\n\n## New enchantments (evolve up to level III)\n\n| Enchantment | Item | What it does | Altar catalyst |\n| --- | --- | --- | --- |\n| Maelstrom | Trident | A whirlpool opens where the trident lands and pulls in hostile mobs. It lasts twice as long in water or rain | Prismarine Shard |\n| Cluster Bolt | Crossbow | The arrow splits into 3, 4 or 5 fragments on impact | Arrow |\n| Shepherd | Shears | Extra wool when shearing, sometimes in a random color. Saplings from leaves, and apples at level III | Wheat |\n| Fertile | Hoe | Tilling makes the crops around you grow one stage (radius 2, 3 and 4) | Pumpkin Seeds |\n| Landscaper | Shovel | Makes paths in 3x3, 5x5 or 7x7. Sneak to make just one | Clay Ball |\n| Archaeologist | Brush | Brushing suspicious sand or gravel has a chance of an extra find (sherds, emeralds, diamonds, a sniffer egg) | Decorated Pot |\n| Afterburner | Elytra | Rockets last longer and leave a trail of fire that burns mobs | Fire Charge |\n| Skewer | Spear | Chance to pierce the target and hit the enemy behind it | Pointed Dripstone |\n| Mirror | Shield | Blocking a projectile damages whoever shot it | Glass |\n| Slide | Leggings | Sneak while running to slide forward | Packed Ice |\n\n## Hunter contracts\n- **Bounty Master:** summon him by dropping a lectern on the ritual altar with 20 levels. There can only be one per area.\n- Click him to get 3 contracts, which change every Minecraft day. You can only have one active, and you can abandon it.\n- 38 contracts in 3 rarities: Rare (60% of the time), Epic (30%) and Legendary (10%).\n- Examples: kill 40 Wither Skeletons in the Nether, kill 50 Skeletons with arrows, bring 9 Wither Skeleton skulls, kill 2 Wardens, bring 4 Nether Stars.\n- Kill contracts count by themselves and show a bar at the top. For delivery contracts, click the Bounty Master with the items.\n- **Reward:** a contract enchantment book of the contract's rarity. Legendary contracts also give a bonus Rare book.\n- **Admins:** `/function ee:contract/remove_master` removes the Bounty Master when you stand next to him.\n\n## Contract enchantments (batch 1 of 4: 25 of 100)\n\nThey only come from contracts: not from the enchanting table, loot, villagers or the altar. The tooltip shows them as ✪ CONTRACT.\n\n| Enchantment | Rarity | Item | What it does |\n| --- | --- | --- | --- |\n| Bounty Sense | Rare | Helmet | Targets of your active contract glow within 48 blocks |\n| Headhunter | Rare | Sword or axe | Mobs can drop their head (25%, or 10% for Wither Skeletons) |\n| Second Wind | Rare | Chestplate | Below 4 hearts: Regeneration III and Speed II for 5 s; every 60 s |\n| Cloud Step | Rare | Boots | Sneak in mid-air to make a 3x3 cloud that holds you for 2 s; every 8 s |\n| Quickdraw | Rare | Bow | Arrows fly 40% faster and hit harder |\n| Hearty Meal | Rare | Helmet | Eating gives Saturation and Haste I for 30 s |\n| Lucky Strike | Rare | Pickaxe | Each ore can drop an extra diamond or emerald (3%) or netherite scrap (0.5%) |\n| Magma Walker | Rare | Boots | Lava under your feet turns into magma for a few seconds, and magma doesn't hurt you |\n| Backstab | Rare | Sword | Hitting from behind deals 5 extra damage |\n| Hunter's Mark | Rare | Bow | The arrow marks the target for 8 s, and your next melee hit deals 6 extra damage |\n| Blink | Epic | Leggings | Double-tap sneak to teleport 8 blocks forward; every 6 s |\n| Chain Lightning | Epic | Trident | The hit jumps to 3 nearby enemies for 5 damage, without fire |\n| Inferno | Epic | Axe | Every 4th hit bursts into flames: 6 area damage and fire |\n| Soul Harvest | Epic | Sword | Every 10 kills fully heals you and gives Resistance II for 10 s |\n| Gravity Well | Epic | Mace | Hitting while falling pulls in every enemy within 7 blocks and stuns them for 2 s |\n| Demolition | Epic | Bow or crossbow | Arrows explode on impact without breaking blocks |\n| Phantom Wings | Epic | Elytra | Sneak while gliding to boost without rockets; every 4 s |\n| Berserker | Epic | Chestplate | Strength I below half health, and Strength II below a quarter |\n| Venom Cloud | Epic | Crossbow | Arrows leave a poison cloud for 6 s |\n| Beastmaster | Epic | Helmet | Your wolves, cats and parrots within 24 blocks get Strength, Resistance and Regeneration |\n| Starfall | Legendary | Sword | Every 15 kills, a rain of stars deals 10 damage to every enemy within 10 blocks |\n| Time Warp | Legendary | Helmet | Below 3 hearts, sends you back to where you were 5 s ago with the health you had; every 5 min |\n| Dragon's Breath | Legendary | Bow | Every 5th arrow is a dragon fireball |\n| Kingslayer | Legendary | Sword or axe | 10 extra damage against bosses and mini bosses |\n| Death Scythe | Legendary | Hoe | Each hit sweeps enemies within 3 blocks for 7 damage and heals you a little for each one |\n\n## Other changes\n- The guide now has 3 volumes and a new chapter: Hunter Contracts.\n",
+"ench": [
+"afterburner",
+"archaeologist",
+"backstab",
+"beastmaster",
+"berserker",
+"blink",
+"bounty-sense",
+"chain-lightning",
+"cloud-step",
+"cluster-bolt",
+"death-scythe",
+"demolition",
+"dragons-breath",
+"fertile",
+"gravity-well",
+"headhunter",
+"hearty-meal",
+"hunters-mark",
+"inferno",
+"kingslayer",
+"landscaper",
+"lucky-strike",
+"maelstrom",
+"magma-walker",
+"mirror",
+"phantom-wings",
+"quickdraw",
+"second-wind",
+"shepherd",
+"skewer",
+"slide",
+"soul-harvest",
+"starfall",
+"time-warp",
+"venom-cloud"
+]
+},
+{
+"v": "v5.2",
+"md": "# Enchantments Expansion v5.2 Changelog: Echo Shards without a limit\n\n- **Enchanted Echo Shard:** the +3 limit is gone. Each shard applied at the altar adds +1 slot, with no maximum.\n- The shard's description and the guide now say there is no limit.\n",
+"ench": []
+},
+{
+"v": "v5.1",
+"md": "# Enchantments Expansion v5.1 Changelog: Lightning no longer burns loot\n\n## Fixes\n- **Thunder Strike:** items dropped by a mob killed by the lightning no longer burn. They are protected from fire, lightning and lava for 10 seconds.\n- The same protection applies to the other lightning in the pack: the Storm Caller fusion and the Tempest ultimate.\n\n## Living items\n- 68 new lines with Bee Swarm Simulator references (Mondo Chick, Vicious Bee, Royal Jelly, Coconut Crab, the quest bears, the fields and more), spread across the 7 personalities.\n- There are now 1,116 lines, all different.\n",
+"ench": [
+"storm-caller",
+"thunder-strike"
+]
+},
+{
+"v": "v5.0",
+"md": "# Enchantments Expansion v5.0 Changelog: Evolution at the altar\n\nLeveling up is now much harder. It is done at the ritual altar with a material and XP levels.\n\n## Evolution\n- Level I fills up quickly. The next levels need 3, 6, 10 and 15 times as much as level I.\n- An item with a full bar no longer levels up by itself: the tooltip says READY TO EVOLVE and the chat tells you what is missing.\n- Only the owner can evolve an item that has an owner.\n- Evolving plays an animation with a spiral, a column of light, a ring and sounds.\n\n| Level | Material | XP levels |\n| --- | --- | --- |\n| II | Lapis Lazuli Block | 10 |\n| III | Diamond Block | 40 |\n| IV | Netherite Ingot | 60 |\n| V | Nether Star | 80 |\n\n## Enchanted Echo Shard\n- New item: Echo Shard + Netherite Block + Lapis Lazuli Block on the altar, with 10 levels. Crafting it plays an animation.\n- Drop it on the altar next to an item to give that item +1 enchantment slot, up to +3. Applying it plays an animation.\n\n## Enchantment slots\n- Each item holds 3 enchantments from the pack (4 if it is netherite). Vanilla enchantments don't count.\n- The tooltip shows ◈ Enchantment slots used/maximum. If there is one too many (for example from an anvil), it comes back as a book.\n\n## Legendary items\n- A cooldown bar at the top of the screen turns green and says READY when the ability recharges, with a sound.\n- **Void Walker:** 2 min.\n- **Wither's Wrath:** Wrath Burst every 30 s (Wither III on nearby enemies, Absorption II for you).\n- **Sculk Heart:** a guaranteed sonic boom every 15 s (before, a 25% chance).\n- **Tidecaller:** Tidal Surge when you get hit in water, every 30 s.\n\n## Effects and tooltips\n- New particles and sounds for fusions, combos, Legendary items and ultimates. Combos show their name on the action bar.\n- Fusions show as ◆ FUSION and Legendary enchantments as ★ LEGENDARY.\n- Combos show as active, or \"needs X\" when the other piece is missing.\n\n## Other changes\n- **Offhand upgrades:** Giant and Tiny were removed. New ones: Anchor (less knockback) and Aquatic (faster swimming).\n- **Double Hit** uses an Amethyst Cluster as its catalyst instead of an Echo Shard.\n- Guide I has two new chapters: Enchantment Slots, and Cooldowns & Tooltips.\n\n## Updating from 4.3\n- No items are lost. Items that already had a lot of progress show READY TO EVOLVE and have to be taken to the altar with the material.\n- If an item has more pack enchantments than slots, the extra one comes back as a book.\n- Items that already had Giant or Tiny keep it. Anchor and Aquatic only appear in new choices.\n",
+"ench": [
+"double-hit",
+"sculk-heart",
+"tidecaller",
+"void-walker",
+"withers-wrath"
+]
+},
+{
+"v": "v4",
+"md": "# Enchantments Expansion v4.x Changelog\n\nSummary of the 4.x versions.\n\n- **Items that talk:** more than 1,000 lines in English and 7 personalities.\n- Item owners, boss and mob trophies, and PvP duels (Champion and Warlord).\n- 9 ultimates for Legendary items.\n- **New enchantments:** Excavator, Treasure Hunter, Reaper, Angler, Shockwave, Parachute and Lunar.\n- New fusions and new combos: Earthquake with a stored lunge, Gold Rush, Endless Harvest, Hookshot, Moon Pack and Sky Diver.\n- Shockwave makes a seismic wave, and Uplift triggers every 10 hits. It works with Wind Burst.\n- Earthquake indicator above the hotbar, and a Legendary item indicator.\n- Renamed items keep their name.\n",
+"ench": [
+"angler",
+"excavator",
+"lunar",
+"parachute",
+"reaper",
+"shockwave",
+"treasure-hunter"
+]
+},
+{
+"v": "v3.1",
+"md": "# Enchantments Expansion v3.1 Changelog\n\nSummary of this version.\n\n- Path upgrades when you max out an enchantment (no damage, armor or hearts).\n- Fusions trigger by chance.\n- Legendary enchantments from bosses.\n- Fusion altar.\n- Guide book and the `/trigger ee.menu` menu.\n",
+"ench": []
+},
+{
+"v": "v2",
+"md": "# Enchantments Expansion v2.x Changelog\n\nSummary of the 2.x versions.\n\n- Every enchantment evolves as you use it, with a description in English.\n- New enchantments: Grapple, Bounce, Necromancer, Ricochet, Frenzy, Echolocation, Replant and Portal.\n- Curses.\n",
+"ench": [
+"bounce",
+"echolocation",
+"frenzy",
+"grapple",
+"necromancer",
+"portal",
+"replant",
+"ricochet"
+]
+},
+{
+"v": "v1.2",
+"md": "# Enchantments Expansion v1.2 Changelog\n\nSummary of this version.\n\n- Ported the original datapack from Minecraft 26.2 to 26.3 (pack format 121).\n",
+"ench": []
 }
 ],
 "voices": {
