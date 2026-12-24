@@ -273,7 +273,7 @@ V.news = ["What's New", "What's New", () => 'Everything each version adds, the n
   const x = NW[nv]; if (!x) return '<p>No version notes yet.</p>';
   const n = x.news, F = n.fresh, a = nfx(x), old = NW.slice(nv + 1).filter(l => l.news.fresh.length).slice(0, 3);
   return `<div class="tabs" role="group" aria-label="Version">${NW.map((l, i) => `<button data-nv="${i}" aria-pressed="${i === nv}">${esc(l.v)}</button>`).join('')}</div>
-<h2 style="margin-top:28px">${esc(n.title || x.v)}</h2><p class="dim" style="margin:8px 0 22px">${esc(x.v)}${nv ? '' : ', the latest version'}${F.length ? `. ${plural(F.length, 'new enchantment')}${a ? ` with ${plural(a, 'animation')}` : ''}` : ''}.</p>
+<h2 style="margin-top:28px">${esc(n.title || x.v)}</h2><p class="dim" style="margin:8px 0 22px">${esc(x.v)}${nv ? '' : x.v === 'v' + D.version ? ', the latest version' : ', the latest version with new content'}${F.length ? `. ${plural(F.length, 'new enchantment')}${a ? ` with ${plural(a, 'animation')}` : ''}` : ''}.</p>
 ${F.length ? `<div class="newb">${F.map(i => newBook(E[i])).join('')}</div>` : ''}${n.md ? `<h2 class="mt" style="margin-bottom:16px">${F.length ? 'Also in ' + esc(x.v) : 'In this version'}</h2><div class="log">${md(n.md)}</div>` : ''}
 ${old.map(l => `<div class="row mt" style="justify-content:space-between;margin-bottom:16px"><h2>${esc(l.v)}: ${esc(l.news.title)}</h2><button data-nv="${NW.indexOf(l)}">See ${esc(l.v)}</button></div>${shop(l.news.fresh.map(i => E[i]))}`).join('')}`;
 }, () => { $$('[data-nv]').forEach(b => b.onclick = () => { nv = +b.dataset.nv; tone('page'); body(); if (!b.closest('.tabs')) scrollTo(0, 0); }); const t = $('.tabs [aria-pressed=true]'); if (t) t.parentElement.scrollLeft = t.offsetLeft - 60; }];
