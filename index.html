@@ -3,33 +3,50 @@
 <head>
 <meta charset="utf-8">
 <title>Enchantments Expansion wiki</title>
-<meta name="claude:search" content="A game wiki for the Enchantments Expansion datapack. Search every enchantment by item and source, watch the datapack animations in 3D, plan a full gear loadout on an anvil that detects combos, and look up fusions, hunter contracts, elements, the Rift, the Frostmas event, titles and changelogs. Pixel-art midnight library with an enchanting altar, floating book and flying runes.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Every enchantment of the Enchantments Expansion datapack for Minecraft. Search them, watch their animations in 3D, plan your gear on the anvil, and look up fusions, contracts, elements, the Rift and Frostmas.">
+<meta name="theme-color" content="#09070e">
+<meta property="og:title" content="Enchantments Expansion wiki">
+<meta property="og:description" content="Every enchantment, with its real animations in 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estebanmanangonj-lang.github.io/enchantments-wiki/">
+<meta property="og:image" content="https://estebanmanangonj-lang.github.io/enchantments-wiki/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
-<link href="wiki.css?v=10.13.1-1798077863" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..125,400..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="wiki.css?v=10.13.1-1798128904" rel="stylesheet">
 </head>
 <body>
+<a class="skip" href="#app" onclick="document.getElementById('app').focus();return false">Skip to the content</a>
 <header class="top">
-  <a class="logo" href="#library"><canvas id="logo" width="20" height="24"></canvas><span>Enchantments Expansion</span></a>
-  <div class="sw"><button id="snd" aria-pressed="true">Sound</button><button id="mot" aria-pressed="true">Motion</button></div>
+  <a class="logo" href="#library" aria-label="Enchantments Expansion, library"><img id="logo" alt="" width="25" height="30"><span>Enchantments Expansion</span></a>
   <nav id="nav" aria-label="Sections"></nav>
+  <div class="sw"><button id="snd" aria-pressed="true"></button><button class="mb" data-menu>Menu</button></div>
 </header>
 <section class="hero" id="hero">
-  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hst sw" id="hst"></div>
+  <canvas id="runes" aria-hidden="true" hidden></canvas>
+  <nav class="hsg" id="hsg" aria-label="Stands of the NPCs"></nav>
   <div class="htext">
     <h1 id="ht">Enchantments Expansion</h1>
     <p id="hs">The full library.</p>
+    <div class="row" id="hx"></div>
   </div>
+  <div class="hcap" id="hcap" hidden></div>
 </section>
-<main id="app"></main>
+<main id="app" tabindex="-1"></main>
 <footer id="foot"></footer>
+<nav id="dock" aria-label="Main sections"></nav>
+<dialog id="menu" aria-label="Menu"></dialog>
 <dialog id="dlg" aria-label="Enchantment"></dialog>
 <dialog id="fxd" aria-label="Animation"></dialog>
 <div id="toast" role="status"></div>
-<script src="data.js?v=10.13.1-1798077863"></script>
-<script src="pixels.js?v=10.13.1-1798077863"></script>
-<script src="player.js?v=10.13.1-1798077863"></script>
-<script src="wiki.js?v=10.13.1-1798077863"></script>
+<script src="data.js?v=10.13.1-1798128904"></script>
+<script src="hero.js?v=10.13.1-1798128904"></script>
+<script src="pixels.js?v=10.13.1-1798128904"></script>
+<script src="player.js?v=10.13.1-1798128904"></script>
+<script src="sound.js?v=10.13.1-1798128904"></script>
+<script src="motion.js?v=10.13.1-1798128904"></script>
+<script src="wiki.js?v=10.13.1-1798128904"></script>
 </body>
 </html>

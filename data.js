@@ -3909,7 +3909,7 @@ window.WIKI = {
 "fits": "Tridents",
 "desc": "Hit an enemy: a portal opens under it and another above. It falls in a loop for 4 seconds (2 for players), faster and faster, and crashes for 35 damage (12 to players). Not on bosses. Cooldown: 40s.",
 "source": "80 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -3929,7 +3929,7 @@ window.WIKI = {
 "fits": "Spears",
 "desc": "Hit an enemy to chain it to up to 3 others within 8 blocks for 8 seconds: 60% of the damage you deal to one hits the rest too (25% to players). Cooldown: 20s.",
 "source": "80 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -4219,7 +4219,7 @@ window.WIKI = {
 "fits": "Swords, Axes and Spears",
 "desc": "Every kill gives you Strength and Speed for 4 seconds. A second kill in that time raises both to level II.",
 "source": "70 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.3.0"
@@ -4279,7 +4279,7 @@ window.WIKI = {
 "fits": "Chestplates",
 "desc": "15% chance to phase out of a hit (8% against players).",
 "source": "80 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.3.0"
@@ -4385,7 +4385,7 @@ window.WIKI = {
 "fits": "Maces",
 "desc": "A falling hit deals 20 damage around you (8 to players) and changes the area for 5 seconds: the Nether burns, the End teleports, the Moon lifts and the Deep Dark screams. Cooldown: 15s.",
 "source": "85 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -4488,7 +4488,7 @@ window.WIKI = {
 "fits": "Helmets",
 "desc": "Look up and double-tap sneak: 9 portals fire copies of your hotbar for 8 seconds, 8 damage each (3 to players). Swords sweep, axes slow, pickaxes pierce and food heals you. Cooldown: 90s.",
 "source": "90 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -4510,7 +4510,7 @@ window.WIKI = {
 "fits": "Swords, Axes and Spears",
 "desc": "Every 5th hit, a clone repeats it with 60% true damage (35% against players) and pulls the enemy to you.",
 "source": "70 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.3.0"
@@ -4530,7 +4530,7 @@ window.WIKI = {
 "fits": "Boots",
 "desc": "Sneak in the air to teleport 12 blocks where you look. The spot you left explodes. 2 charges, 12s each.",
 "source": "60 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.3.0"
@@ -4550,7 +4550,7 @@ window.WIKI = {
 "fits": "Shields",
 "desc": "Every 3 blocked hits, a rift pulls enemies within 8 blocks, damages them and stuns them for 1 second. Cooldown: 15s.",
 "source": "50 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.7.0",
@@ -4612,7 +4612,7 @@ window.WIKI = {
 "fits": "Swords",
 "desc": "Press drop (Q) with it in your hand: for 6 seconds each swing leaves a cut floating in the air, up to 6. Sneak to shatter them all: 12 damage each (5 to players, 3 cuts at most). Cooldown: 75s.",
 "source": "90 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -4656,7 +4656,7 @@ window.WIKI = {
 "fits": "Swords and Axes",
 "desc": "+1 max heart for every player you kill, up to +3. You lose them when you die. Killing mobs heals 1 heart.",
 "source": "90 Rift Shards",
-"npc": "Rift Gate",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.3.0"
@@ -4861,7 +4861,7 @@ window.WIKI = {
 "fits": "Bows",
 "desc": "Sneak and shoot a block, then another within 64 blocks: two linked portals for 30 seconds. Players go through them, and your arrows come out aimed at the nearest enemy with x2 damage (x1.3 to players). Cooldown: 30s.",
 "source": "70 Rift Shards",
-"npc": "Elemental Sage",
+"npc": "Riftkeeper",
 "slot": 0,
 "logs": [
 "v10.12.0"
@@ -11065,6 +11065,412 @@ window.WIKI = {
 "I remember my true bearer."
 ]
 },
+"npcs": [
+{
+"id": "courier",
+"does": "Pays you to carry the mail. Every delivery is a race.",
+"where": "At the Post Office, with the hot-air balloon tied to its roof.",
+"stand": "Post Office",
+"name": "Courier",
+"col": "#E8705A",
+"exp": "The Lost Post Road",
+"charter": "Builds the stand wherever you want. Free, and you can ask again if you lose it.",
+"line": "Rain, dragons or creepers, the mail arrives. Need work?",
+"quests": [
+[
+"Common",
+"Sealed Parcel, 15 minutes",
+"2 Courier Stamps"
+],
+[
+"Rare",
+"Hand it to a player",
+"5 Courier Stamps, and 2 for them"
+],
+[
+"Epic",
+"Fragile Express: 1500 blocks",
+"12 Courier Stamps"
+],
+[
+"Primordial",
+"To the End and back",
+"1 Primordial Core and a Primordial book"
+]
+],
+"shop": [
+"featherstep",
+"return-to-sender",
+"express",
+"relay-runner",
+"postmark",
+"signed-sealed",
+"junk-mail",
+"tailwind",
+"wrong-address",
+"zipline",
+"refund",
+"special-delivery",
+"boxed-up"
+],
+"cur": "Courier Stamps",
+"note": "The parcel breaks if you take damage, drop it or run out of time."
+},
+{
+"id": "relic-seeker",
+"does": "Gives you maps to things that were buried long ago, and pays in Relic Shards for every find.",
+"where": "At the Relic Camp, under the bones of a giant. A Relic Seeker without a camp visits villages, and moves on after 3 days.",
+"stand": "Relic Camp",
+"name": "Relic Seeker",
+"col": "#F2C14E",
+"exp": "The Buried Kingdom",
+"charter": "Builds the stand wherever you want. Free, and you can ask again if you lose it.",
+"line": "Every stone here is a letter nobody finished reading. Want a map?",
+"quests": [
+[
+"Common",
+"A buried chest",
+"2 Relic Shards"
+],
+[
+"Rare",
+"A ruin with a riddle",
+"5 Relic Shards"
+],
+[
+"Epic",
+"Three lost fragments",
+"12 Relic Shards"
+],
+[
+"Primordial",
+"The Lost Vault: 4 maps and a guardian",
+"1 Primordial Core and a Primordial book"
+]
+],
+"shop": [
+"curators-touch",
+"ancient-stride",
+"cartographers-eye",
+"echo-of-the-past",
+"fossil-shell",
+"golem-heart",
+"temple-traps",
+"timeworn-edge",
+"temple-boulder",
+"hungry-fossil",
+"scarab-plague",
+"mimic",
+"raptor-rider"
+],
+"cur": "Relic Shards"
+},
+{
+"id": "sages",
+"name": "Elemental Sages",
+"does": "Five teachers, one for each element. You choose your element with one of them, and they test you until your weapon reaches its final form.",
+"where": "At the Altar of Elements, each one in front of their pillar.",
+"stand": "Altar of Elements",
+"exp": "The Five Pillars",
+"charter": "Builds the stand wherever you want. Free, and you can ask again if you lose it.",
+"col": "#e8c25a",
+"sages": [
+{
+"el": "earth",
+"name": "Sage of Earth",
+"col": "#B08850",
+"text": "Tank and zone control. Outlasts everyone, but barely moves.",
+"weapon": "Stoneheart Shield"
+},
+{
+"el": "fire",
+"name": "Sage of Fire",
+"col": "#FF7A1A",
+"text": "Burst and pressure. The highest damage in a short time, but almost no defense.",
+"weapon": "Emberfang Axe"
+},
+{
+"el": "air",
+"name": "Sage of Air",
+"col": "#A9E8FF",
+"text": "Mobility and space control. The best mobility in the game, but the lowest damage.",
+"weapon": "Galebreaker Spear"
+},
+{
+"el": "water",
+"name": "Sage of Water",
+"col": "#40A0F5",
+"text": "Sustain and control. Heals and cleanses better than anyone, but weaker away from water.",
+"weapon": "Tideborn Blade"
+},
+{
+"el": "lightning",
+"name": "Sage of Lightning",
+"col": "#FFE04A",
+"text": "Assassin and duelist. The best in 1v1 fights if it keeps hitting, but little defense.",
+"weapon": "Stormlash Blade"
+}
+],
+"line": "The element listens to you. What do you need?",
+"quests": [
+[
+"Common",
+"Practice",
+"300 Elemental XP"
+],
+[
+"Rare",
+"Your element's way",
+"700 Elemental XP and 1 Primordial Shard"
+],
+[
+"Epic",
+"A test of endurance",
+"1500 Elemental XP and 3 Primordial Shards"
+],
+[
+"Primordial",
+"Defeat your Echo",
+"Attunement"
+]
+],
+"shop": [
+"harmony",
+"scholar",
+"living-ground",
+"personal-cloud",
+"wild-cards",
+"little-planet",
+"resonance",
+"colossal-hands",
+"spirit-beast"
+],
+"cur": "Primordial Shards",
+"extra": [
+[
+"Primordial Core",
+"10 Primordial Shards"
+]
+],
+"services": [
+[
+"Codex",
+"A new copy of your Codex"
+],
+[
+"Replace weapon",
+"Forge your weapon again. Old copies turn to dust."
+],
+[
+"Mastery Trials",
+"Daily trials for your element"
+]
+]
+},
+{
+"id": "riftkeeper",
+"does": "Opens the Rifts and sells their keys. Up to 4 players can go in together.",
+"where": "Next to the Rift Gate.",
+"stand": "Rift Gate",
+"name": "Riftkeeper",
+"col": "#B06CFF",
+"exp": "The Broken Sky",
+"charter": "Builds the stand wherever you want. Free, and you can ask again if you lose it.",
+"line": "Cross a chain of rooms and beat the Rift Guardian in the last one.",
+"rifts": [
+{
+"name": "Common Rift",
+"rooms": "5 rooms",
+"cost": "1 free entry a day"
+},
+{
+"name": "Rare Rift",
+"rooms": "8 rooms",
+"cost": "1 Rare Key"
+},
+{
+"name": "Epic Rift",
+"rooms": "12 rooms",
+"cost": "1 Epic Key and 2 Corruptions"
+},
+{
+"name": "Primordial Rift",
+"rooms": "15 rooms",
+"cost": "4 Epic Keys, once a week"
+}
+],
+"shop": [
+"riftborn-aegis",
+"rift-walker",
+"overflow",
+"rift-echo",
+"wormhole",
+"endless-fall",
+"entangled",
+"phase-shift",
+"reality-smash",
+"rift-armory",
+"severance",
+"soul-tithe"
+],
+"cur": "Rift Shards",
+"extra": [
+[
+"Rare Key",
+"10 Rift Shards"
+],
+[
+"Epic Key",
+"25 Rift Shards"
+]
+]
+},
+{
+"id": "bounty-master",
+"does": "Offers 3 hunting contracts, new every Minecraft day, and leads the four Expeditions of the whole server.",
+"where": "In The Dark Tavern. To call him, throw a Lectern on the ritual altar with 20 levels.",
+"stand": "The Dark Tavern",
+"name": "Bounty Master",
+"col": "#ffb35c",
+"line": "Pick one contract. New contracts arrive every Minecraft day.",
+"exps": [
+{
+"name": "The Lost Post Road",
+"line": "The mail has not moved in a hundred years. Bandits took the road.",
+"opens": "courier",
+"stages": [
+[
+"Letters to Nowhere",
+"12,800 paper"
+],
+[
+"Saddle the Couriers",
+"3,200 leather"
+],
+[
+"The Long Way Around",
+"500,000 blocks travelled"
+],
+[
+"Clear the Road",
+"2,500 illagers and 100 ravagers"
+]
+]
+},
+{
+"name": "The Buried Kingdom",
+"line": "Someone buried a kingdom on purpose. I want to know who.",
+"opens": "relic-seeker",
+"stages": [
+[
+"Mountains of Sand",
+"25,600 sandstone"
+],
+[
+"Bones of the King",
+"12,800 bones"
+],
+[
+"Older Than Fire",
+"256 ancient debris"
+],
+[
+"The Restless Dead",
+"5,000 undead"
+]
+]
+},
+{
+"name": "The Five Pillars",
+"line": "Five pillars held the elements in place. All five fell.",
+"opens": "sages",
+"stages": [
+[
+"Raise the Pillars",
+"25,600 deepslate"
+],
+[
+"Pillar of Fire",
+"2,500 blazes"
+],
+[
+"Pillar of Air",
+"250 breezes"
+],
+[
+"Pillar of Water",
+"2,500 guardians and 20 elder guardians"
+]
+]
+},
+{
+"name": "The Broken Sky",
+"line": "There is a crack in the sky. On the other side, something is counting us.",
+"opens": "riftkeeper",
+"stages": [
+[
+"Frame of the Gate",
+"6,400 obsidian"
+],
+[
+"Eyes in the Dark",
+"5,000 endermen"
+],
+[
+"The Deep Answers",
+"50 wardens"
+],
+[
+"Break the Sky",
+"25 withers and 5 ender dragons"
+]
+]
+}
+]
+},
+{
+"id": "wintertrader",
+"does": "Trades winter enchantments for Frost Shards.",
+"where": "Trapped in eternal ice. He only comes during Frostmas, and the server has to free him first.",
+"name": "Wintertrader",
+"col": "#8fdcff",
+"line": "Brrr... thank you, hunters! Bring me Frost Shards and I'll trade you my finest winter enchantments.",
+"shop": [
+"absolute-zero",
+"avalanche",
+"blizzard",
+"brain-freeze",
+"cold-snap",
+"festive-blessing",
+"frozen-comet",
+"gingerbread-guard",
+"glacial-smash",
+"glacier-wall",
+"ice-fishing",
+"ice-sculptor",
+"ice-skates",
+"icicle-lance",
+"northern-lights",
+"permafrost",
+"polar-power",
+"sleigh-ride",
+"snow-machine",
+"snowballer",
+"snowflake-shower",
+"stinger-frost",
+"stocking-stuffer",
+"yeti-call",
+"yeti-fur"
+],
+"trades": [
+"Normal book: 32 shards",
+"Legendary: 1 Frost Heart + 32 shards",
+"Mythic: 4 Frost Hearts + 1 Prime Enchanted Echo Shard",
+"Frost Heart: 64 shards"
+],
+"quests6": 6
+}
+],
 "fx": [
 {
 "id": "b_aegis",
@@ -15063,6 +15469,54 @@ window.WIKI = {
 "name": "Title unlocked"
 }
 ],
+"hero": {
+"library": [
+"rx_boss_6",
+"fz_aurora",
+"phoenix",
+"rb_worlds",
+"high_tide",
+"po_crate",
+"fz_start",
+"ult_storm",
+"b_undying"
+],
+"rift": [
+"rx_gate",
+"rb_rift"
+],
+"frostmas": [
+"fz_start",
+"fz_wt"
+],
+"earth": [
+"rock_wall",
+"seismic"
+],
+"fire": [
+"fire_mark_boom",
+"fire_charge_hit"
+],
+"air": [
+"gust",
+"gale_lunge"
+],
+"water": [
+"high_tide",
+"current"
+],
+"lightning": [
+"discharge",
+"lightning_step"
+],
+"news": [
+"sag_ground_air",
+"sag_planet_air",
+"sag_hands_call",
+"sag_cloud_call",
+"sag_card_air"
+]
+},
 "adm": {
 "n": 600000,
 "s": "KZoGrCIIqSTZllid47b+FQ==",
