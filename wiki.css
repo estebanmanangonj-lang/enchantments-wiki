@@ -129,3 +129,10 @@ dialog[open] .book{animation:op .3s cubic-bezier(.2,.9,.3,1.1)}@keyframes op{fro
 .wt{border-color:var(--teal);color:var(--teal)}
 .pg .wt{color:#fff}
 @media(max-width:480px){.fxb button{padding:8px 9px;font-size:14px}}
+/* what's new */
+.newb{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.newb article{display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;align-items:start;border-top:6px solid var(--t);background:#0005;padding:18px}
+.newb .cov{padding:0;border:0;background:none;min-height:0;cursor:pointer}.newb article>div{display:grid;gap:8px}.newb h3{color:var(--t);overflow-wrap:anywhere}
+@media(max-width:480px){.newb article{grid-template-columns:60px minmax(0,1fr);padding:14px}.newb .cov,.newb .cov img{width:60px;height:72px}}
+/* admin key */
+.ak{display:grid;gap:12px;max-width:420px}.ak input{width:100%;background:#0d0815;font-size:17px}.ak button{justify-self:start}

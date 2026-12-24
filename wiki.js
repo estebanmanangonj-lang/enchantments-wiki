@@ -54,7 +54,7 @@ function theater(ids) { const d = $('#fxd'), pick = i => { $('.fxt', d).textCont
 
 /* ---------- library ---------- */
 let q = '', kindSel = '', srcSel = '', shown = 60;
-const card = e => { const h = hid(e); return `<button class="bk ${/mythic|draconic/.test(src(e) + e.tier) ? 'my sh' : /legendary|riftborn|primordial/.test(src(e) + e.tier) ? 'sh' : ''} ${h ? 'sealed' : ''}" data-e="${e.id}" style="--t:${mix(col(e), .25)}" ${h ? `aria-label="Sealed ${tierName(e)} enchantment for ${esc(e.fits)}"` : ''}><span class="cov">${img(e)}</span><b>${esc(e.name)}</b><small>${esc(e.fits)}${e.max > 1 ? ', max ' + RN[e.max] : ''}<br>${tierName(e)}${e.logs ? ', changed in ' + e.logs[0] : ''}</small><span class="d">${esc(e.desc)}</span></button>`; };
+const card = e => { const h = hid(e); return `<button class="bk ${/mythic|draconic/.test(src(e) + e.tier) ? 'my sh' : /legendary|riftborn|primordial/.test(src(e) + e.tier) ? 'sh' : ''} ${h ? 'sealed' : ''}" data-e="${e.id}" style="--t:${mix(col(e), .25)}" ${h ? `aria-label="Sealed ${tierName(e)} enchantment for ${esc(e.fits)}"` : ''}><span class="cov">${img(e)}</span><b>${esc(e.name)}</b><small>${esc(e.fits)}${e.max > 1 ? ', max ' + RN[e.max] : ''}<br>${tierName(e)}${e.logs ? (e.since === e.logs[0] ? ', new in ' : ', changed in ') + e.logs[0] : ''}</small><span class="d">${esc(e.desc)}</span></button>`; };
 function list() {
   const w = q.toLowerCase().split(/\s+/).filter(Boolean);
   const L = D.ench.filter(e => (!kindSel || e.on.includes(kindSel)) && (!srcSel || src(e) === srcSel) && (!w.length || !hid(e) && w.every(x => (e.name + ' ' + e.desc + ' ' + e.fits + ' ' + tierName(e) + ' ' + (e.catalyst || '')).toLowerCase().includes(x)))).sort((a, b) => w.length ? b.name.toLowerCase().startsWith(w[0]) - a.name.toLowerCase().startsWith(w[0]) || a.name.localeCompare(b.name) : a.name.localeCompare(b.name));
@@ -265,11 +265,42 @@ const md = s => {
 V.changelog = ['Changelog', 'Changelog', () => 'One book per version, the newest first.', () => { const L = D.logs.some(l => l.v === 'v' + D.version) ? D.logs : [{v: 'v' + D.version, md: ''}, ...D.logs], x = L[lg] || L[0], C = ['#8e2f3f', '#2f6f77', '#6a4a9c', '#a06a2a', '#39507f']; return `<div class="spines">${L.map((l, i) => `<button data-l="${i}" aria-pressed="${l === x}" style="--c:${C[i % 5]}">${esc(l.v)}</button>`).join('')}</div>
 <div class="log" style="margin-top:22px">${x.md ? md(x.md) : `<h2>${esc(x.v)}</h2><p>The notes for this version haven't been added yet.</p>`}</div>${x.ench?.length ? `<h2 class="mt" style="margin-bottom:16px">In this version</h2>${shop(x.ench.map(i => E[i]))}` : ''}`; }, () => $$('[data-l]').forEach(b => b.onclick = () => { const x = $('.spines').scrollLeft; lg = +b.dataset.l; tone('page'); body(); $('.spines').scrollLeft = x; })];
 
+/* ---------- what's new: everything one version adds, the newest first ---------- */
+const NW = D.logs.filter(l => l.news); let nv = 0;
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, nfx = l => l.news.fresh.reduce((a, i) => a + fxOf(m => m.en === i).length, 0);
+const newBook = e => { const h = hid(e), s = h ? 'rune' : ''; return `<article style="--t:${mix(col(e), .25)}"><button class="cov sh" data-e="${e.id}" aria-label="Open ${h ? 'a sealed book' : esc(e.name)}">${img(e)}</button><div><h3 class="${s}">${esc(e.name)}</h3><p class="dim">${esc(e.fits)}, ${tierName(e)}</p><p class="${s}">${esc(e.desc)}</p>${h ? '' : `<p class="dim">${how(e)}</p>${watch(fxOf(m => m.en === e.id))}`}</div></article>`; };
+V.news = ["What's New", "What's New", () => 'Everything each version adds, the newest first.', () => {
+  const x = NW[nv]; if (!x) return '<p>No version notes yet.</p>';
+  const n = x.news, F = n.fresh, a = nfx(x), old = NW.slice(nv + 1).filter(l => l.news.fresh.length).slice(0, 3);
+  return `<div class="tabs" role="group" aria-label="Version">${NW.map((l, i) => `<button data-nv="${i}" aria-pressed="${i === nv}">${esc(l.v)}</button>`).join('')}</div>
+<h2 style="margin-top:28px">${esc(n.title || x.v)}</h2><p class="dim" style="margin:8px 0 22px">${esc(x.v)}${nv ? '' : ', the latest version'}${F.length ? `. ${plural(F.length, 'new enchantment')}${a ? ` with ${plural(a, 'animation')}` : ''}` : ''}.</p>
+${F.length ? `<div class="newb">${F.map(i => newBook(E[i])).join('')}</div>` : ''}${n.md ? `<h2 class="mt" style="margin-bottom:16px">${F.length ? 'Also in ' + esc(x.v) : 'In this version'}</h2><div class="log">${md(n.md)}</div>` : ''}
+${old.map(l => `<div class="row mt" style="justify-content:space-between;margin-bottom:16px"><h2>${esc(l.v)}: ${esc(l.news.title)}</h2><button data-nv="${NW.indexOf(l)}">See ${esc(l.v)}</button></div>${shop(l.news.fresh.map(i => E[i]))}`).join('')}`;
+}, () => { $$('[data-nv]').forEach(b => b.onclick = () => { nv = +b.dataset.nv; tone('page'); body(); if (!b.closest('.tabs')) scrollTo(0, 0); }); const t = $('.tabs [aria-pressed=true]'); if (t) t.parentElement.scrollLeft = t.offsetLeft - 60; }];
+
+/* ---------- admin commands: encrypted in data.js, opened here with the owner's key (AES-256-GCM, never stored) ---------- */
+let adm = null;
+const unlock = async word => {
+  const A = D.adm, b = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), C = crypto.subtle;
+  const k = await C.deriveKey({name: 'PBKDF2', hash: 'SHA-256', salt: b(A.s), iterations: A.n}, await C.importKey('raw', new TextEncoder().encode(word), 'PBKDF2', false, ['deriveKey']), {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await C.decrypt({name: 'AES-GCM', iv: b(A.i)}, k, b(A.d))));
+};
+V.admin = ['Admin', 'Admin commands', () => 'Only for the owner of the server.', () => !D.adm ? '<p>There are no admin notes in this version.</p>' : adm
+  ? `<div class="row"><button id="lk">Lock again</button></div>${adm.map(l => `<h2 class="mt" style="margin-bottom:16px">${esc(l.v)}</h2><div class="log">${md(l.md)}</div>`).join('')}`
+  : `<form id="ak" class="ak"><label for="akw">Key</label><input id="akw" type="password" autocomplete="current-password" required><button>Open</button><p id="akm" role="alert" class="dim">These notes are encrypted.</p></form>`,
+  () => {
+    if ($('#lk')) $('#lk').onclick = () => { adm = null; body(); };
+    if ($('#ak')) $('#ak').onsubmit = async e => {
+      e.preventDefault(); const m = $('#akm'); m.textContent = 'Opening...';
+      try { adm = await unlock($('#akw').value.trim()); tone('page'); if (view === 'admin') body(); } catch { m.textContent = 'That key does not open it.'; }
+    };
+  }];
+
 /* ---------- routing ---------- */
 let view = '', sub = 'fire';
-const NAV = ['library', 'guide', 'anvil', 'animations', 'recipes', 'contracts', 'elements', 'rift', 'frostmas', 'titles', 'changelog'];
+const NAV = ['library', 'news', 'guide', 'anvil', 'animations', 'recipes', 'contracts', 'elements', 'rift', 'frostmas', 'titles', 'changelog'];
 $('#nav').innerHTML = NAV.map(k => [k, V[k]]).map(([k, v]) => `<a href="#${k}" data-v="${k}">${v[0]}</a>`).join('');
-$('#foot').innerHTML = `<p>Enchantments Expansion ${D.version}, for Minecraft 26.3. This wiki is generated from the datapack itself.</p><p>Fan-made. Not affiliated with Mojang or Microsoft.</p>`;
+$('#foot').innerHTML = `<p>Enchantments Expansion ${D.version}, for Minecraft 26.3. This wiki is generated from the datapack itself.</p><p>Fan-made. Not affiliated with Mojang or Microsoft.</p><p><a href="#admin">Admin</a></p>`;
 const body = () => { if (!$('#fxd').open) Player.stop(); $('#app').innerHTML = `<div class="wrap">${V[view][3]()}</div>`; V[view][4]?.(); const t = $('.tabs [aria-current]'); if (t) t.parentElement.scrollLeft = t.offsetLeft - 60; };
 function route() {
   let h = location.hash.slice(1), b = null; if (h.startsWith('b--')) { b = h.slice(3); h = 'anvil'; } if (el[h]) { sub = h; h = 'elements'; } if (!V[h]) h = 'library';

@@ -266,6 +266,7 @@ function cover(t, col) {
 const rnd = s => () => (s = Math.imul(s ^ s >>> 15, 1 | s), s ^= s + Math.imul(s ^ s >>> 7, 61 | s), ((s ^ s >>> 14) >>> 0) / 4294967296);
 const TH = {
   library: {sky: ['#0d0815', '#241338'], glow: '#b58cff', p: ['#d9c2ff', '#8df5ea', '#ff9df2']},
+  news: {sky: ['#0a1020', '#123f4a'], hills: ['#17424d', '#0c2630'], glow: '#4be3d2', p: ['#8df5ea', '#ffd166', '#ff9df2'], kind: 'rise', o: 'altar'},
   guide: {sky: ['#0f0a1a', '#2a1b3f'], hills: ['#2b1d42', '#1c1230'], glow: '#4be3d2', p: ['#d9c2ff', '#8df5ea'], kind: 'rise', o: 'altar'},
   recipes: {sky: ['#1a0a18', '#4a1838'], hills: ['#38112c', '#210a1b'], glow: '#ff8df0', p: ['#ff9df2', '#8df5ea', '#ffd166'], kind: 'rise', o: 'altar'},
   contracts: {sky: ['#1b1010', '#6d3425'], hills: ['#4a2119', '#2c130f'], glow: '#ffb35c', p: ['#ffcf7a', '#ff8a4c'], kind: 'rise', o: 'camp'},
