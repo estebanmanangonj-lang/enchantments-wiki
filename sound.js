@@ -1,13 +1,13 @@
 // Every sound is made here with Web Audio, there are no audio files: short effects, and a quiet ambience that follows the section.
 const Sound = (() => {
-  let ac, bus, fxBus, bedBus, verb, on = true, ambient = true, want = 'library', cur = null, hush = 0, made = 0, awake = false;
+  let ac, bus, fxBus, bedBus, verb, on = false, ambient = true, want = 'library', cur = null, hush = 0, made = 0, awake = false;
   const now = () => ac.currentTime, rnd = (a, b) => a + Math.random() * (b - a), any = L => L[Math.random() * L.length | 0];
   function wake() { // browsers only allow sound after a click, a tap or a key
     if (!on) return false;
     if (!ac) {
       try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch { return false; }
-      const lim = ac.createDynamicsCompressor(); lim.threshold.value = -14; lim.ratio.value = 6; bus = ac.createGain(); bus.gain.value = .8; bus.connect(lim).connect(ac.destination);
-      fxBus = ac.createGain(); fxBus.connect(bus); bedBus = ac.createGain(); bedBus.gain.value = .5; bedBus.connect(bus);
+      const lim = ac.createDynamicsCompressor(); lim.threshold.value = -14; lim.ratio.value = 6; bus = ac.createGain(); bus.gain.value = .5; bus.connect(lim).connect(ac.destination);
+      fxBus = ac.createGain(); fxBus.connect(bus); bedBus = ac.createGain(); bedBus.gain.value = .38; bedBus.connect(bus);
       const n = ac.sampleRate * 2.4 | 0, b = ac.createBuffer(2, n, ac.sampleRate); for (let c = 0; c < 2; c++) { const q = b.getChannelData(c); for (let i = 0; i < n; i++) q[i] = (Math.random() * 2 - 1) * (1 - i / n) ** 3.2; }
       verb = ac.createConvolver(); verb.buffer = b; const wet = ac.createGain(); wet.gain.value = .55; verb.connect(wet).connect(bus);
     }
@@ -24,7 +24,6 @@ const Sound = (() => {
     a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(v, t + Math.min(.02, d / 4)); a.gain.exponentialRampToValueAtTime(.0001, t + d); s.connect(l).connect(a).connect(out); if (w) { const g = ac.createGain(); g.gain.value = w; a.connect(g).connect(verb); } s.start(t, Math.random() * 2, d + .05);
   }
   const FX = {
-    hover: () => osc(rnd(1500, 1750), .035, .012, {type: 'triangle'}),
     tap: () => { osc(620, .06, .06, {to: 430}); noise(.02, .05, 3200); },
     type: () => noise(.022, .05, rnd(2400, 3400), {q: 2}),
     page: () => { noise(.17, .16, 1500, {to: 4200}); noise(.05, .08, 700, {at: .1}); },
@@ -38,7 +37,7 @@ const Sound = (() => {
     off: () => osc(523, .16, .06, {to: 311}),
     no: () => osc(170, .16, .07, {type: 'square', to: 90})
   };
-  function play(k) { if (k !== 'hover' && k !== 'type') made = 1; if (!on || !awake || !ac) return; const t = performance.now(); if ((k === 'hover' || k === 'type') && t - hush < 55) return; hush = t; FX[k]?.(); }
+  function play(k) { if (k !== 'type') made = 1; if (!on || !awake || !ac) return; const t = performance.now(); if (k === 'type' && t - hush < 55) return; hush = t; FX[k]?.(); }
   /* the 3D animations: a soft thud or sparkle for each burst of particles */
   let lastBurst = 0;
   function burst(n) { if (!on || !awake || !ac) return; const t = performance.now(); if (t - lastBurst < 95) return; lastBurst = t; const v = Math.min(1, n / 40); noise(.1 + v * .3, .035 + v * .1, 500 + (1 - v) * 2400, {to: 220, w: .25}); if (v > .35) osc(95, .3, .13 * v, {to: 42}); else osc(any([880, 988, 1175, 1319, 1568]), .4, .018, {w: .6}); }
@@ -61,7 +60,7 @@ const Sound = (() => {
   };
   // each NPC has the sound of the place they live in
   BED.courier = [[87.3, 130.8, 196, 261.6], .015, ['bandpass', 700, .035, .11], bell([784, 1047, 1319]), [2, 6]]; BED['relic-seeker'] = [[58.3, 87.3, 116.5], .026, ['bandpass', 460, .055, .13], bell([349, 466, 523]), [4, 9]];
-  BED.sages = [[65.4, 98, 130.8, 196], .024, ['lowpass', 300, .04, .08], bell([523, 659, 784, 1047]), [2, 5]]; BED.riftkeeper = BED.rift; BED['bounty-master'] = BED.contracts; BED.wintertrader = BED.frostmas; BED.npcs = BED.courier;
+  BED.home = BED.animations; BED.sages = [[65.4, 98, 130.8, 196], .024, ['lowpass', 300, .04, .08], bell([523, 659, 784, 1047]), [2, 5]]; BED.riftkeeper = BED.rift; BED['bounty-master'] = BED.contracts; BED.wintertrader = BED.frostmas; BED.npcs = BED.courier;
   function stop(b, s) { if (!b) return; clearTimeout(b.tm); const t = now(); b.g.gain.cancelScheduledValues(t); b.g.gain.setTargetAtTime(0, t, s / 3); setTimeout(() => { b.src.forEach(x => { try { x.stop(); } catch {} }); b.g.disconnect(); }, s * 1500); }
   function bed() {
     const k = BED[want] ? want : 'library', live = on && ambient && awake && !document.hidden; if (!ac || cur && live && cur.k === k) return; stop(cur, 1.4); cur = null; if (!live) return;
@@ -75,7 +74,6 @@ const Sound = (() => {
   for (const e of ['click', 'pointerup', 'keydown']) addEventListener(e, () => { if (on && (!awake || ac?.state === 'suspended') && wake()) bed(); }, true);
   /* anything pressed without a sound of its own gets the tap */
   addEventListener('click', e => { made = 0; const b = e.target.closest?.('button,a,summary'); if (b) setTimeout(() => made || play('tap')); }, true);
-  if (matchMedia('(hover:hover)').matches) document.addEventListener('pointerover', e => { const b = e.target.closest?.('button,a,select'); if (b && !b.contains(e.relatedTarget)) play('hover'); });
   return {play, burst, scene(k) { want = k; if (awake) bed(); }, get level() { return {on, ambient, state: ac?.state, bed: cur?.k}; }, get tap() { return ac && {ac, bus}; },
     set(s, a) { on = s; ambient = a; if (on && ac) { ac.resume(); awake = true; } if (ac) bed(); }};
 })();

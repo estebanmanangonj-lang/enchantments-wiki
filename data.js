@@ -15518,16 +15518,10 @@ window.WIKI = {
 }
 ],
 "hero": {
-"library": [
-"rx_boss_6",
-"fz_aurora",
+"home": [
 "phoenix",
-"rb_worlds",
-"high_tide",
-"po_crate",
-"fz_start",
 "ult_storm",
-"b_undying"
+"high_tide"
 ],
 "rift": [
 "rx_gate",
